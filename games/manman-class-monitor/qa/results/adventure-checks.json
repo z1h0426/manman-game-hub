@@ -1,0 +1,14 @@
+{
+  "new_levels": 5,
+  "original_levels": 9,
+  "passed": [
+    "progressive hints and helper in five games",
+    "all 14 levels",
+    "legacy save migration",
+    "refresh persistence",
+    "no duplicate stamp",
+    "320/390/1100px layout",
+    "offline with no network requests",
+    "no JavaScript errors"
+  ]
+}

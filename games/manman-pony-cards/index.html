@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3e9dc"><title>满满的小马开卡桌</title><link rel="icon" href="assets/star.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/art.js"></script><script defer src="assets/game.js"></script></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">✧</span><span>满满的开卡桌<small>PONY CARD ATELIER</small></span></a><nav aria-label="主导航"><button class="nav active" data-page="desk">开卡桌</button><button class="nav" data-page="album">我的卡册 <span id="nav-count">0</span></button></nav><div class="header-right"><button class="sound-toggle" id="sound-toggle" aria-pressed="true">♫ <span>音效已开</span></button><button class="info-button" id="about-button" aria-label="游戏说明">i</button></div></header>
+<main id="main"></main>
+<footer><span>为满满准备的小马宝莉主题同人小游戏</span><span>免费 · 无购买 · 每个编号卡包仅拆一次</span><button id="save-info">收藏保存在这台设备</button></footer>
+<dialog id="card-dialog" class="card-dialog"><button class="dialog-close" id="close-card" aria-label="关闭卡片">×</button><div id="card-detail"></div></dialog>
+<dialog id="info-dialog"><div class="dialog-heading"><h2>给满满的一张小纸条</h2><button class="dialog-close inline" id="close-info" aria-label="关闭说明">×</button></div><p>这是你的开卡桌，一共准备了 <strong>4 个编号卡包</strong>，每包 3 张，共 12 张小马卡片。</p><ul><li><strong>每个编号卡包只拆一次</strong>。拆过就不会重新封回去，也不能重新抽结果。</li><li>如果中途关掉，回来会接着看这个卡包。卡片会留在“我的卡册”里，随时可以欣赏。</li><li>音效可以关闭。桌面支持拖动撕口，也有“撕开封边”按钮。</li><li>进度保存在当前浏览器。清除网站数据、换浏览器或换设备，记录不会自动跟着走。</li><li>本游戏免费，没有购买和充值。稀有标识只表示卡面样式。卡面为自行绘制的同人插画，不是官方实体卡扫描。</li></ul><button class="button" id="info-ok">知道啦，去开卡</button></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div><div class="sr-only" id="announcer" aria-live="polite"></div>
+</body></html>

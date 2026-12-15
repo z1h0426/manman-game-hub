@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f4e9"><title>满满的纸森林奇遇 · 剪动物 · 立体故事</title><link rel="icon" href="assets/leaf.svg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/story.css"><script defer src="assets/game.js"></script></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">✂</span><span>满满的纸森林奇遇<small>A LITTLE PAPER · A FOREST OF FRIENDS</small></span><b>3D</b></a><nav aria-label="主导航"><button class="nav active" id="learn-tab">森林故事</button><button class="nav" id="garden-tab">动物小剧场 <span id="garden-count">0 / 6</span></button></nav><div class="header-tools"><button id="music-button" class="music-toggle" aria-pressed="false">♫ 播放音乐</button><details class="music-settings"><summary aria-label="音乐音量">⌁</summary><div><label for="music-volume">音乐轻一点</label><input id="music-volume" type="range" min="0" max="60" value="24" aria-label="背景音乐音量"><button id="effects-button" aria-pressed="true">剪纸音效已开</button><small>原创 · 纸森林圆舞曲</small></div></details><button id="help-button" aria-label="看看怎么玩">?</button></div></header>
+<main class="app-shell">
+<section class="page-heading"><div><p class="eyebrow">MANMAN & FRIENDS · PAPER FOREST</p><h1>剪出朋友，<span>一起点亮森林。</span></h1><p>一段故事，一只纸动物，一场星光晚会。</p></div><div class="team" aria-label="一起做手工的朋友"><span class="avatar man">满</span><span class="avatar fan">凡</span><span class="avatar yan">妍</span><p>满满 · 韩乐凡 · 赵若妍<br><small>三位朋友的纸艺小队</small></p></div></section>
+<div class="studio-layout">
+<aside class="lesson-sidebar"><div class="sidebar-heading"><strong>故事目录</strong><span id="journey-count">一封森林来信</span></div><div id="lesson-list" class="lesson-list"></div><div class="tiny-note"><span>✧</span><p>不用赶路，故事会等着你。<br>把纸上的朋友，一只只请出来。</p></div></aside>
+<section class="workbench" aria-label="剪纸观察台">
+<div class="bench-heading"><div><span class="live-dot"></span><strong id="stage-label">纸森林的第一封信</strong></div><div class="views" aria-label="观察角度"><button class="active" data-view="front">正面</button><button data-view="side">侧看</button><button data-view="top">俯看</button></div></div>
+<div id="viewport"><div id="scene-host"></div><div id="location-labels"></div><svg id="cut-overlay" aria-label="按顺序沿剪纸轮廓操作"></svg><div class="paper-tag" id="paper-tag">故事从一张彩纸开始</div><div id="stage-caption" class="stage-caption">拖动空白处，换个角度看纸</div><div id="loading"><span>✂</span><strong>正在点亮纸森林</strong><small>准备六位朋友，和一首轻轻的圆舞曲…</small></div></div>
+<div id="lesson-panel" class="lesson-panel"></div>
+</section>
+</div>
+<section class="real-ribbon"><span class="ribbon-scissors">✂</span><div><strong>从故事里走出来，站到你的书桌上。</strong><p>每只动物都有脚撑纸样；剪好、折开，就能做自己的森林晚会。</p></div><button class="button quiet" id="real-ribbon-button">看看彩纸小任务 ↗</button></section>
+</main>
+<footer><span>为周一诺 · 满满做的一座有音乐的纸森林</span><span>离线可玩 · 无广告 · 无购买</span><button id="save-label">本机自动保存</button></footer>
+<dialog id="help-dialog"><button class="close-dialog" data-close="help-dialog" aria-label="关闭">×</button><p class="eyebrow">HELLO, LITTLE PAPER ARTIST</p><h2>满满，纸森林给你寄来一封信。</h2><p>每一章都是一个小故事：<strong>听邀请 → 折纸 → 剪动物 → 展开 → 折脚撑 → 帮它找到位置。</strong></p><p>拖动滑杆可以亲手折纸、展开；剪纸时沿虚线慢慢移动，也可以点下一个金色剪点，或按“轻剪一小口”。</p><p>点“侧看”，能看见叠起来的纸层。拖动观察台还能换角度。韩乐凡和赵若妍会陪你找到小动物的位置，最后一起开晚会。</p><p class="small">进度存在当前浏览器。换设备、换入口或清除网站数据，不会自动带走作品。真实彩纸剪口由大人陪伴，用适合孩子的圆头剪刀。</p><button class="button primary" data-close="help-dialog">开始我的小旅行</button></dialog>
+<dialog id="real-dialog"><button class="close-dialog" data-close="real-dialog" aria-label="关闭">×</button><div id="real-content"></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div><div class="sr-only" id="announcer" aria-live="polite"></div>
+</body></html>

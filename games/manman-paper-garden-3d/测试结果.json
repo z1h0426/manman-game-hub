@@ -1,0 +1,25 @@
+{
+  "passed": [
+    "Real WebGL scene, six progressive lessons, and first fold cannot be skipped",
+    "Pointer follows sequential cut targets; an interrupted cut resumes at the same point",
+    "Prediction gives a gentle retry, unfolding is interactive, and the paper artwork exports as SVG",
+    "Completed 1: 一封爱心信, 2 physical layers, cut and unfold linked",
+    "Completed 2: 风的叶子书签, 2 physical layers, cut and unfold linked",
+    "Completed 3: 蝴蝶准备起飞, 2 physical layers, cut and unfold linked",
+    "Completed 4: 四瓣花开了, 4 physical layers, cut and unfold linked",
+    "Completed 5: 星星小窗花, 4 physical layers, cut and unfold linked",
+    "Completed 6: 雪花的八个秘密, 8 physical layers, cut and unfold linked",
+    "Garden contains one of each work, photo download, real-paper task and printable pattern link",
+    "Lesson, garden and real craft dialog fit 320–1440px screens",
+    "All six A4 craft sheets render, with cut lines, retained folds and actual-paper instructions",
+    "No JavaScript errors or external network dependencies",
+    "Local index.html works completely offline and retains folding/cutting progress"
+  ],
+  "errors": [],
+  "extra_checks": [
+    "手机真实触摸依次剪过4个点",
+    "完整时长3D折纸动画",
+    "禁用WebGL时兼容画面仍可折纸和剪纸",
+    "纸样几何与镜像展开3项自动验证"
+  ]
+}

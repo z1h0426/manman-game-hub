@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f0e1"><title>满满的值日手账 · 校园益智游戏</title>
+<!--STYLE--></head>
+<body>
+<header class="top"><div class="top-in"><div class="brand"><span id="book"></span><div><strong>课间手作社</strong><small>二年级 · 校园游戏</small></div></div>
+<nav aria-label="小工具"><button id="sound" aria-pressed="false">♫ 音效关</button><button id="album">✿ 印章册 <b id="total">0/14</b></button></nav></div></header>
+<main>
+<section id="home" aria-label="值日手账首页">
+<div class="cover"><div class="cover-copy"><span class="tab">二年级 · 手工展特刊</span><h1>满满的<span>值日手账</span></h1><p>手工展快开幕了！满满，和韩乐凡、赵若妍一起，<br class="wide">把班里的三件小事安排好吧。</p><button id="start" class="primary big"></button></div><div id="campus" class="campus"></div><i class="perfs" aria-hidden="true"></i></div>
+<section class="adventure-home" aria-labelledby="adventure-title"><div class="adventure-heading"><div><div class="eyebrow">新增五关 · 课后创意工坊</div><h2 id="adventure-title">一起办场小小手作展</h2></div><span id="adventure-progress"></span></div><p class="intro-line">从挂彩旗开始，一次解开一个小任务。不着急，我们可以一起想。</p><div id="adventure-path"></div><button class="primary" id="adventure-start">开始新故事 →</button></section>
+<div class="entry-head"><div><div class="eyebrow"><span class="dash"></span> 今日值日单</div><h2 id="day-title"></h2></div><div class="days" role="group" aria-label="选择手账页"></div></div>
+<p id="day-story" class="intro-line"></p><div id="list" class="cards"></div>
+<div class="foot"><span>✎ 满满的校园手账</span><span id="foot-note"></span></div></section>
+<section id="work" hidden><div class="work-rail"><button id="back" class="link-btn">← 回手账</button><span id="work-page"></span></div>
+<article class="sheet"><header class="sheet-header"><div id="work-icon"></div><div><div class="eyebrow" id="work-label"></div><h1 id="work-title" tabindex="-1"></h1></div></header><div id="puzzle"></div><div class="coach"><button id="hint" class="link-btn">✦ 给我一条提示</button><button id="help-step" class="link-btn" hidden>♡ 一起做一步</button><p id="feedback" role="status" aria-live="polite"></p><small id="gentle-note" hidden>不着急，提示可以再点一次。想换个思路，也可以先回手账休息。</small></div></article></section>
+</main>
+<dialog id="dialog"><div id="dialog-body"></div></dialog>
+<!--SCRIPTS--></body></html>

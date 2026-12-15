@@ -1,0 +1,20 @@
+{
+  "passed": [
+    "Six unique story chapters and genuine WebGL paper forest",
+    "65-second music actually plays; independent music/effect toggles and volume work",
+    "Sequential pointer cutting, reload resume and audio preferences persist",
+    "Chapter 1: 小兔棉棉, cut → unfold → front/back supports → correct story location",
+    "Chapter 2: 小狐狸栗栗, cut → unfold → front/back supports → correct story location",
+    "Chapter 3: 猫头鹰点点, cut → unfold → front/back supports → correct story location",
+    "Chapter 4: 小刺猬团团, cut → unfold → front/back supports → correct story location",
+    "Chapter 5: 小乌龟慢慢, cut → unfold → front/back supports → correct story location",
+    "Chapter 6: 小鹿星星, cut → unfold → front/back supports → correct story location",
+    "Story finale has all six residents, real-paper tasks, unique collection and PNG photo",
+    "Story, crafting controls and dialogs fit 320–1440px screens",
+    "All six printable silhouettes include attached feet and assembly instructions",
+    "No browser errors or external runtime network requests",
+    "Mobile local-file offline game and music work; touch cutting and save survive reload",
+    "Original stereo music file is included and lasts over 65 seconds"
+  ],
+  "errors": []
+}

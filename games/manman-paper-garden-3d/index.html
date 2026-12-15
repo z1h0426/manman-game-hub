@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f4e9"><title>满满的纸上花园 · 3D剪纸小课堂</title><link rel="icon" href="assets/leaf.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/game.js"></script></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">✂</span><span>满满的纸上花园<small>FOLD A LITTLE · IMAGINE A LOT</small></span><b>3D</b></a><nav aria-label="主导航"><button class="nav active" id="learn-tab">剪纸小课堂</button><button class="nav" id="garden-tab">我的花园 <span id="garden-count">0 / 6</span></button></nav><div class="header-tools"><button id="sound-button" aria-pressed="true" aria-label="关闭声音">♫</button><button id="help-button" aria-label="看看怎么玩">?</button></div></header>
+<main class="app-shell">
+<section class="page-heading"><div><p class="eyebrow">MANMAN & FRIENDS · PAPER GARDEN</p><h1>一张纸，<span>展开小宇宙。</span></h1><p>折一折，剪一剪，让想象慢慢长出形状。</p></div><div class="team" aria-label="一起做手工的朋友"><span class="avatar man">满</span><span class="avatar fan">凡</span><span class="avatar yan">妍</span><p>满满 · 韩乐凡 · 赵若妍<br><small>三位朋友的纸艺小队</small></p></div></section>
+<div class="studio-layout">
+<aside class="lesson-sidebar"><div class="sidebar-heading"><strong>六段小旅行</strong><span id="journey-count">从第一刀开始</span></div><div id="lesson-list" class="lesson-list"></div><div class="tiny-note"><span>✧</span><p>没有倒计时，也不用抢着剪。<br>慢一点，纸会告诉你秘密。</p></div></aside>
+<section class="workbench" aria-label="剪纸观察台">
+<div class="bench-heading"><div><span class="live-dot"></span><strong id="stage-label">3D 剪纸观察台</strong></div><div class="views" aria-label="观察角度"><button class="active" data-view="front">正面</button><button data-view="side">侧看</button><button data-view="top">俯看</button></div></div>
+<div id="viewport"><div id="scene-host"></div><svg id="cut-overlay" aria-label="按顺序沿剪纸轮廓操作"></svg><div class="paper-tag" id="paper-tag">一张彩纸 · 还没对折</div><div id="stage-caption" class="stage-caption">拖动空白处，换个角度看纸</div><div id="loading"><span>✂</span><strong>正在铺好满满的手工桌</strong><small>准备彩纸、剪刀，还有一点点想象…</small></div></div>
+<div id="lesson-panel" class="lesson-panel"></div>
+</section>
+</div>
+<section class="real-ribbon"><span class="ribbon-scissors">✂</span><div><strong>屏幕里发现秘密，彩纸上创造惊喜。</strong><p>做完一件作品，就可以打印纸样，和大人一起拿彩纸试一试。</p></div><button class="button quiet" id="real-ribbon-button">看看彩纸小任务 ↗</button></section>
+</main>
+<footer><span>为周一诺 · 满满做的一间小小手工屋</span><span>离线可玩 · 无广告 · 无购买</span><button id="save-label">本机自动保存</button></footer>
+<dialog id="help-dialog"><button class="close-dialog" data-close="help-dialog" aria-label="关闭">×</button><p class="eyebrow">HELLO, LITTLE PAPER ARTIST</p><h2>满满，欢迎来种一座纸上花园。</h2><p>每一关都有五个小动作：<strong>折纸 → 沿线剪 → 猜一猜 → 展开 → 放进花园。</strong></p><p>拖动滑杆可以亲手折纸、展开；剪纸时沿虚线慢慢移动，也可以点下一个金色剪点，或按“轻剪一小口”。</p><p>点“侧看”，能看见叠起来的纸层。拖动观察台还能换角度。韩乐凡和赵若妍会轮流给你提示。</p><p class="small">进度存在当前浏览器。换设备、换入口或清除网站数据，不会自动带走作品。真实彩纸剪口由大人陪伴，用适合孩子的圆头剪刀。</p><button class="button primary" data-close="help-dialog">开始我的小旅行</button></dialog>
+<dialog id="real-dialog"><button class="close-dialog" data-close="real-dialog" aria-label="关闭">×</button><div id="real-content"></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div><div class="sr-only" id="announcer" aria-live="polite"></div>
+</body></html>

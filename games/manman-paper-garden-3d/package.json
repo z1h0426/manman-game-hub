@@ -1,0 +1,13 @@
+{
+  "name": "manman-paper-garden-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "scripts": {
+    "build": "node ../../node_modules/esbuild/bin/esbuild src/main.js --bundle --format=iife --minify --outfile=assets/game.js --legal-comments=linked && node ../../node_modules/esbuild/bin/esbuild src/print.js --bundle --format=iife --minify --outfile=assets/print.js --legal-comments=linked",
+    "test": "node --test qa/geometry.test.mjs"
+  }
+}

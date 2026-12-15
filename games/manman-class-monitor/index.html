@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f0e1"><title>满满的值日手账 · 校园益智游戏</title>
+<style>:root{--ink:#343f38;--muted:#59685e;--cream:#fffaf0;--green:#375d4e;--coral:#c87351;--edge:#cfc7af;color:var(--ink);font:16px/1.55 "PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background-color:#f5f1e4;background-image:radial-gradient(#b9ae9161 .65px,transparent .8px);background-size:7px 7px}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}button:focus-visible{outline:3px solid #9e542e;outline-offset:4px}button{transition:transform .13s,box-shadow .13s}button:active:not(:disabled){transform:translateY(1px)}[hidden]{display:none!important}
+.top{border-bottom:1px solid #cfc9b7;background:#faf7ebee}.top-in,main{max-width:1128px;margin:auto;padding:0 36px}.top-in{height:72px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{display:flex;align-items:center;gap:10px}.brand svg{width:40px;display:block;transform:rotate(-7deg)}.brand strong{font-size:17px;letter-spacing:.09em}.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:.13em}nav{display:flex;gap:10px}nav button,.link-btn{border:1px solid #c8c7b4;background:#fffbf0;border-radius:24px;padding:6px 14px;font-size:14px;font-weight:650;min-height:40px}nav b{font-size:12px;background:#e7ead7;color:#4f654e;border-radius:12px;padding:3px 7px;margin-left:2px}nav button:hover,.link-btn:hover,.chip:hover{background:#f1ecd9}
+main{padding-top:27px;padding-bottom:18px}.cover{position:relative;isolation:isolate;display:grid;grid-template-columns:47% 53%;align-items:center;min-height:284px;border:1px solid #c3c2a4;border-radius:20px 12px 18px 10px;background:linear-gradient(100deg,#eff0d7,#f1edcf 85%);box-shadow:0 4px 0 -1px #d7d2b9;overflow:hidden}.cover::after{content:"";position:absolute;z-index:-1;inset:0;background-image:radial-gradient(#bcb69c .75px,transparent .9px);background-size:5px 5px;opacity:.35}.cover-copy{padding:28px 0 30px 40px;position:relative;z-index:1}.tab{background:#f3d6a0;border:1px solid #b79a6e;display:inline-block;font-size:11px;letter-spacing:.16em;font-weight:750;color:#684b30;padding:4px 10px;transform:rotate(-2deg);box-shadow:1px 2px 0 #d9c8a4}.cover h1{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-weight:900;font-size:clamp(33px,4.15vw,61px);line-height:1.22;letter-spacing:-.06em;margin:15px 0 10px;color:#304d40}.cover h1 span{color:#395b49}.cover-copy p{margin:0 0 17px;color:#495f4f;font-size:15px}.campus{align-self:stretch;display:grid;align-content:center;margin-left:-14px;padding:2px 8px 0 0}.campus svg{width:100%;display:block}.perfs{position:absolute;width:9px;left:-5px;top:9px;bottom:9px;background:radial-gradient(ellipse,#faf6e8 4px,transparent 4.7px) 0 0/9px 18px repeat-y}
+.primary{border:1px solid #304a3d;border-radius:10px;background:#426a55;color:#fffdf1;font-weight:750;padding:9px 18px;box-shadow:0 3px 0 #294a39;min-height:42px}.primary:hover{background:#355c49}.big{padding:10px 20px;letter-spacing:.05em}.entry-head{margin:24px 0 0;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}.eyebrow{font-size:11px;font-weight:750;letter-spacing:.15em;color:#71664e}.dash{width:22px;height:2px;background:#bb7853;display:inline-block;vertical-align:middle;margin-right:4px}.entry-head h2{font-size:26px;letter-spacing:-.025em;margin:3px 0 0;line-height:1.4}.days{display:flex;gap:3px;background:#ebe7d8;border:1px solid #cecab9;border-radius:20px;padding:3px}.days button{border:none;background:transparent;font-size:13px;padding:4px 11px;min-height:32px;border-radius:16px}.days [aria-pressed=true]{background:#fffdf2;box-shadow:0 1px 4px #8f8b7042;font-weight:bold}.days [aria-disabled=true]{color:#6f7067}.intro-line{font-size:14px;color:var(--muted);margin:5px 0 16px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{--wash:#dbe6d7;--accent:#466d5a;position:relative;min-width:0;border:1px solid #c9c4af;border-radius:14px;overflow:hidden;box-shadow:0 3px 0 -1px #d6d0bb;padding:0;text-align:left;display:flex;flex-direction:column;align-items:stretch;background:#fffaf0;transition:transform .16s,box-shadow .16s}.card:nth-child(2){--wash:#f2dfc2;--accent:#9a593d}.card:nth-child(3){--wash:#dde6e8;--accent:#4b696c}.card:hover{transform:translateY(-3px);box-shadow:0 6px 0 -2px #cbc6b2}.card-art{position:relative;display:grid;place-items:center;height:90px;background-color:var(--wash);background-image:repeating-linear-gradient(0deg,transparent 0 15px,#fff4 15px 16px),repeating-linear-gradient(90deg,transparent 0 15px,#fff4 15px 16px);border-bottom:1px dashed #c3bfa9}.card-art svg{height:88px;width:160px}.num{position:absolute;top:10px;left:13px;font:bold 14px/1.4 Georgia,serif;letter-spacing:.06em;color:var(--accent)}.checked{position:absolute;right:9px;top:8px;font-size:11px;background:#fff7df;color:#54725a;border:1px solid #82a087;border-radius:8px;padding:2px 5px;transform:rotate(5deg)}.card-txt{position:relative;padding:13px 42px 15px 16px}.card-txt strong{font-size:20px;display:block;line-height:1.5}.card-txt small{font-size:13px;color:var(--muted)}.card-arrow{position:absolute;right:12px;bottom:16px;display:grid;place-items:center;border:1px solid #c7c8b4;background:var(--wash);color:var(--accent);border-radius:50%;width:24px;height:24px}.foot{margin:22px 0 0;border-top:1px dashed #c7c1ad;padding:9px 2px;display:flex;justify-content:space-between;gap:8px;color:#686f61;font-size:12px}
+.work-rail{display:flex;align-items:center;justify-content:space-between;max-width:840px;margin:0 auto 13px}.work-rail span{font-size:13px;color:var(--muted)}.sheet{max-width:840px;margin:auto;padding:22px clamp(16px,4vw,48px) 24px;background:#fffaf0;border:1px solid #cdc5ae;border-radius:14px;box-shadow:0 4px 0 -1px #d9d2bf}.sheet-header{display:flex;align-items:center;gap:14px;border-bottom:1px dashed var(--edge);padding-bottom:10px;margin-bottom:16px}.sheet-header svg{width:80px;display:block}.sheet-header h1{font-size:27px;line-height:1.35;margin:3px 0}.puzzle-intro{font-size:17px;font-weight:650}.clues{display:flex;flex-wrap:wrap;gap:6px}.clue{background:#f0efdd;border-radius:7px;padding:5px 10px;color:#41594a;font-size:15px}.play-area{background:#f6f1e1;border:1px solid #d5ccb5;border-radius:12px;padding:16px}.choices,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.actions{margin-top:14px}.chip{background:#fff9e6;border:1px solid #bdbda8;border-radius:9px;min-height:42px;padding:6px 12px;font-weight:650}.coach{margin-top:18px;display:flex;align-items:center;gap:13px;flex-wrap:wrap;border-top:1px dashed var(--edge);padding-top:12px}.coach p{flex:1 1 200px;margin:0;font-size:15px;color:#694e33}.coach .link-btn{background:#f8ebcf;color:#6f5236}.link-btn{white-space:nowrap}
+dialog{width:min(92vw,455px);padding:25px;border:1px solid #b9b296;border-radius:18px;color:var(--ink);background:#fff9e7;box-shadow:0 12px 50px #25332840;max-height:88vh;overflow-y:auto}dialog::backdrop{background:#34463ad1}dialog h2{font-size:24px;margin:8px 0}dialog p{margin:6px 0 14px}dialog .actions{justify-content:center}dialog.reward{text-align:center}.medal{display:inline-grid;place-items:center;background:#f6d08c;width:92px;height:92px;border:4px double #9a7143;outline:2px dashed #b38a52;outline-offset:-9px;border-radius:50%;transform:rotate(-7deg);margin:8px 0;animation:stamp .35s ease-out}.medal svg{width:80px;height:58px}.album-row{margin:12px 0;padding:10px 0;border-top:1px dashed var(--edge)}.album-row strong{font-size:15px}.stamps{display:flex;gap:7px;margin-top:6px}.stamps span{flex:1;text-align:center;border:1px dashed #bbb6a7;border-radius:8px;color:#777568;padding:4px;font-size:12px}.stamps span.got{background:#e2ead3;border:1px solid #8da584;color:#3c5f49;font-weight:700}.stamps svg{width:48px;height:28px;display:block;margin:auto}.stamps span:not(.got) svg{filter:grayscale(1);opacity:.38}.reward .eyebrow{margin-top:5px}.life-tip{background:#eeeeda;border:1px dashed #bfbfa3;border-radius:10px;padding:10px;font-size:14px}
+@keyframes stamp{from{transform:scale(1.5) rotate(-20deg);opacity:0}to{transform:scale(1) rotate(-7deg);opacity:1}}
+@media(max-width:750px){.top-in,main{padding-left:18px;padding-right:18px}.cover-copy{padding-left:22px}.cover{min-height:240px}.cover-copy p{font-size:14px}.wide{display:none}.cards{gap:9px}.card-txt{padding-left:12px;padding-right:30px}.card-txt strong{font-size:17px}.card-txt small{font-size:12px}.card-arrow{right:7px;width:20px;height:20px}}
+@media(max-width:580px){.top-in{height:58px}.brand{gap:5px}.brand svg{width:31px}.brand strong{font-size:14px}.brand small{font-size:9px}.top-in,main{padding-left:12px;padding-right:12px}main{padding-top:13px}nav{gap:4px}nav button{font-size:12px;padding:5px 7px;min-height:35px}nav b{font-size:10px;padding:2px 4px}.cover{display:block}.cover-copy{position:relative;padding:20px 17px 0}.cover h1{font-size:36px;margin:12px 0 4px}.cover-copy p{font-size:14px;max-width:290px;margin:0 0 11px}.cover .big{font-size:14px;min-height:39px;padding:7px 13px}.campus{position:relative;width:min(92%,350px);margin:-8px 0 0 auto;padding:0}.entry-head{margin-top:17px;align-items:center;gap:6px}.entry-head h2{font-size:21px}.days{gap:0;padding:2px}.days button{font-size:12px;padding:4px 6px}.intro-line{font-size:13px;margin-bottom:10px}.cards{grid-template-columns:1fr;gap:8px}.card{flex-direction:row;align-items:stretch;min-height:76px}.card-art{flex:0 0 29%;height:auto;border:0;border-right:1px dashed #bab7a6}.card-art svg{max-width:92%;height:65px}.num{top:2px;left:4px;font-size:11px}.card-txt{flex:1;align-self:center;padding:10px 28px 10px 12px}.card-txt small{font-size:13px}.card-arrow{bottom:calc(50% - 12px)}.checked{right:1px;top:1px;font-size:9px}.foot{margin-top:14px}.sheet{padding:14px 12px}.sheet-header{gap:8px;margin-bottom:11px}.sheet-header h1{font-size:22px}.sheet-header svg{width:58px}.coach{gap:8px}.coach p{flex-basis:100%}.eyebrow{font-size:10px}.work-rail{margin-bottom:8px}.play-area{padding:10px}}
+@media(max-width:365px){.entry-head{align-items:flex-start;flex-direction:column}.campus{width:84%}.cover h1{font-size:32px}.top-in{gap:4px}nav button{padding:4px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.adventure-home{margin-top:22px;padding:19px 20px;background:#fff8e9;border:1px solid #d1bf99;border-radius:15px;box-shadow:0 3px 0 #ddd0b5}.adventure-heading{display:flex;justify-content:space-between;gap:10px;align-items:center}.adventure-heading h2{margin:3px 0 0;font-size:23px}.adventure-heading>span{font-size:12px;color:#725c41;white-space:nowrap;background:#f1e4c6;border-radius:15px;padding:5px 9px}.adventure-home>.intro-line{margin-bottom:14px}#adventure-path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-bottom:14px}.adventure-stop{position:relative;background:#edf0db;border:1px dashed #a5b393;border-radius:12px;padding:12px 6px 9px;display:flex;flex-direction:column;align-items:center;min-width:0}.adventure-stop:nth-child(2n){background:#f5e3cd;border-color:#c7aa84}.adventure-stop:nth-child(3n){background:#e4eeeb;border-color:#9fb7b0}.adventure-stop svg{width:51px;height:51px;transition:transform .2s}.adventure-stop:hover svg{transform:rotate(-6deg) scale(1.07)}.adventure-stop strong{font-size:14px}.adventure-stop small{font-size:11px;color:#676c59;margin-top:3px}.adventure-stop[aria-disabled=true]{background:#edeade;border-color:#d0cbbb;color:#707361}.adventure-stop[aria-disabled=true] svg{filter:grayscale(.7);opacity:.65}.adventure-stop.completed{border-style:solid;border-color:#7f9a79}.adventure-number{position:absolute;left:7px;top:4px;font-size:12px;font-weight:bold;color:#70835d}.extra-stamps{flex-wrap:wrap}.extra-stamps span{flex:1 1 27%;min-width:80px}.adv-game svg{width:45px;height:45px;display:block;flex:none}.adv-note{font-size:14px;color:#616a58;margin:12px 0}.adv-game .chip[aria-pressed=true],.adv-flag[aria-pressed=true],.adv-showcase [aria-pressed=true]{outline:3px solid #71917a;outline-offset:2px;background:#edf2db}.adv-choices{justify-content:center;margin:18px 0}.adv-choices .chip{display:flex;align-items:center;gap:5px;font-size:14px}.adv-choices small{display:block;font-size:12px;color:#626952}.adv-bunting{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:7px;margin:29px 0 18px;border-top:3px solid #a28c65;padding-top:5px}.adv-flag{border:1px solid #d8be93;min-width:0;background:#fff0d2;min-height:77px;border-radius:4px 4px 19px 19px;position:relative;padding:4px;display:grid;place-items:center}.adv-flag:nth-child(3n+1){box-shadow:-5px 0 0 #eadfca}.adv-flag:nth-child(2n){transform:translateY(6px);background:#e5ecda}.adv-flag svg{width:100%;height:auto;max-width:47px}.adv-flag:disabled{color:inherit;opacity:1}.adv-flag span{font-size:26px;font-family:Georgia,serif;color:#a07b46}.adv-pack-layout{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:26px;margin-top:22px}.adv-backpack{position:relative;background:#8fa9aa;border:3px solid #4e7373;border-radius:25px 25px 16px 16px;padding:20px 10px 12px;box-shadow:4px 6px 0 #c0c8b4}.adv-pack-handle{position:absolute;width:44px;height:17px;top:-15px;left:calc(50% - 22px);border:5px solid #587d7e;border-radius:10px 10px 0 0;z-index:-1}.adv-pack-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));aspect-ratio:4/3;gap:3px}.adv-pack-cell{position:relative;border:1px dashed #7a8b82;border-radius:5px;min-height:0;min-width:0;display:grid;place-items:center;background:#f0eee0;padding:0}.adv-pack-cell svg{width:90%;height:90%;max-height:57px}.pack-book{background:#d5e6cd;border:1px solid #a3b797}.pack-pencil{background:#e6c485;border:1px solid #c4a160}.pack-bottle{background:#b4d7d9;border:1px solid #82b3b7}.pack-apple{background:#edc3a4;border:1px solid #c4977c}.pack-tissue{background:#dbbfd4;border:1px solid #b6a0b2}.adv-inventory{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.adv-inventory button{display:flex;gap:4px;align-items:center;text-align:left;font-size:14px;min-width:100px;padding:5px}.adv-inventory svg{width:33px;height:33px}.adv-inventory small{display:block;font-size:10px;font-weight:400;color:#626653}.adv-baskets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.adv-basket{border:2px solid #ba9d72;border-radius:14px 14px 21px 21px;overflow:hidden;background:repeating-linear-gradient(0deg,#e4cea0 0 5px,#ebd8b6 5px 7px)}.adv-person{border:none;border-bottom:1px dashed #b39970;background:#fbf0d4;width:100%;display:flex;flex-direction:column;align-items:center;padding:10px 4px;min-height:157px}.adv-person strong{font-size:15px}.adv-person small{font-size:12px}.adv-person>span:last-child{background:#e1ead2;border:1px solid #a0b18c;border-radius:12px;font-size:12px;padding:2px 9px;margin-top:7px}.adv-face{display:grid;place-items:center;width:42px;height:42px;border:2px solid #8c6d51;border-top:8px solid #6a4e39;background:#f1c49b;border-radius:19px 19px 23px 23px;margin-bottom:4px;font-size:17px;font-weight:800;color:#6d4f3b}.face-1{border-top-color:#45493e;background:#e9cba8}.face-2{border-top-color:#6f574c;background:#f2d2b3}.adv-servings{display:flex;justify-content:center;padding:9px 2px;gap:2px}.adv-servings button{display:flex;flex-direction:column;align-items:center;border:1px solid #bca479;border-radius:6px;background:#fff6df;padding:3px 1px;font-size:12px;min-width:29%}.adv-servings svg{width:30px;height:30px}.adv-servings button:disabled{opacity:.46}.adv-fold-label{max-width:420px;display:flex;justify-content:space-between;font-size:13px;margin:14px auto 6px;gap:20px}.adv-paper{max-width:420px;aspect-ratio:1;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) 8px repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));gap:4px;padding:16px;background:#bf6f63;box-shadow:5px 7px 0 #dfd4ba,inset -7px 0 12px #a85e4d;border:1px solid #a56555;border-radius:5px;transform:rotate(-1deg)}.adv-cut-cell{min-width:0;min-height:0;border:1px dashed #e9af94;border-radius:3px;background:#ce8271;position:relative;padding:0}.adv-cut-cell::after{content:'';position:absolute;inset:20%;border-radius:50% 4px 50% 4px;background:#eee6cf;transform:rotate(45deg) scale(0);transition:transform .23s;box-shadow:inset 2px 2px 3px #9c65564a}.adv-cut-cell.cutout::after{transform:rotate(45deg) scale(1)}.adv-fold{background:repeating-linear-gradient(0deg,#edc78a 0 4px,transparent 4px 9px);width:2px;justify-self:center}.adv-cut-cell.fixed{border-style:solid;border-color:#b76c5f}.adv-showcase{max-width:350px;margin:17px auto;aspect-ratio:1;background:#cba47b;border:7px solid #a78360;border-radius:9px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:7px;padding:5px;box-shadow:5px 6px 0 #d9caae}.adv-showcase button{position:relative;min-height:0;min-width:0;border:0;border-bottom:5px solid #c1a27b;background:#f4e5c5;display:grid;place-items:center;border-radius:4px;padding:3px;color:#8d956e;font-size:24px}.adv-showcase svg{width:74%;height:74%;filter:drop-shadow(2px 3px 0 #b296724d)}.adv-showcase button:disabled{background:#e3e5c5;opacity:1}.adv-pin{position:absolute;right:5px;top:2px;color:#c47560;font-size:12px;text-shadow:1px 1px #8b6353}.adv-finale{display:flex;justify-content:center;gap:4px;margin:15px 0;border-bottom:3px solid #c1a379;padding-bottom:8px}.adv-finale svg{width:17%;height:auto;animation:adv-hop .7s ease-out}.adv-finale svg:nth-child(2n){animation-delay:.1s}@keyframes adv-hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-10px) rotate(-5deg)}}
+@media(max-width:650px){.adventure-home{padding:14px 12px}.adventure-heading h2{font-size:20px}.adventure-heading>span{font-size:11px;padding:4px 7px}#adventure-path{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.adventure-stop:nth-child(4),.adventure-stop:nth-child(5){grid-column:auto}.adventure-stop{padding:8px 3px}.adventure-stop strong{font-size:13px}.adventure-stop small{font-size:10px}.adventure-stop svg{width:42px;height:42px}.adv-bunting{gap:5px}.adv-flag{min-height:57px;padding:2px}.adv-pack-layout{gap:14px;grid-template-columns:1fr}.adv-backpack{width:min(100%,320px);margin:0 auto 7px}.adv-inventory{justify-content:center}.adv-inventory button{min-width:87px}.adv-pack-layout>div:last-child{text-align:center}.adv-baskets{gap:5px}.adv-person{padding:8px 2px;min-height:150px}.adv-servings svg{width:24px;height:26px}.adv-servings button{font-size:11px}.adv-foods{gap:5px}.adv-foods .chip{font-size:12px;padding:4px 6px;gap:3px}.adv-foods svg{width:29px;height:32px}.adv-fold-label{font-size:12px;gap:10px}.adv-paper{padding:10px;gap:3px}}
+@media(max-width:365px){.adventure-heading{align-items:flex-start;flex-direction:column;gap:4px}.adv-flag{min-height:46px}.adv-bunting{gap:4px}.adv-choices{gap:5px}.adv-choices .chip{padding:4px 6px}.adv-choices svg{width:31px;height:35px}}
+@media(prefers-reduced-motion:reduce){.adv-finale svg{animation:none}.adv-cut-cell::after{transition:none}}
+#gentle-note{flex-basis:100%;color:#67705d;font-size:12px;line-height:1.6}.adv-flag:not(:disabled),.adv-pack-cell,.adv-person,.adv-cut-cell:not(.fixed),.adv-showcase button:not(:disabled){touch-action:manipulation}.adventure-stop:focus-visible{outline:3px solid #47745c;outline-offset:3px}
+@media(max-width:650px){.adv-bunting{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:15px;border-top:0}.adv-flag{min-height:65px;border-top:3px solid #ad946d}.adv-flag:nth-child(2n){transform:none}.adv-flag:nth-child(3n+1){box-shadow:none}.adv-flag svg{max-width:42px}.adv-servings button{min-height:48px}.adv-pack-cell{min-height:50px}}
+</style></head>
+<body>
+<header class="top"><div class="top-in"><div class="brand"><span id="book"></span><div><strong>课间手作社</strong><small>二年级 · 校园游戏</small></div></div>
+<nav aria-label="小工具"><button id="sound" aria-pressed="false">♫ 音效关</button><button id="album">✿ 印章册 <b id="total">0/14</b></button></nav></div></header>
+<main>
+<section id="home" aria-label="值日手账首页">
+<div class="cover"><div class="cover-copy"><span class="tab">二年级 · 手工展特刊</span><h1>满满的<span>值日手账</span></h1><p>手工展快开幕了！满满，和韩乐凡、赵若妍一起，<br class="wide">把班里的三件小事安排好吧。</p><button id="start" class="primary big"></button></div><div id="campus" class="campus"></div><i class="perfs" aria-hidden="true"></i></div>
+<section class="adventure-home" aria-labelledby="adventure-title"><div class="adventure-heading"><div><div class="eyebrow">新增五关 · 课后创意工坊</div><h2 id="adventure-title">一起办场小小手作展</h2></div><span id="adventure-progress"></span></div><p class="intro-line">从挂彩旗开始，一次解开一个小任务。不着急，我们可以一起想。</p><div id="adventure-path"></div><button class="primary" id="adventure-start">开始新故事 →</button></section>
+<div class="entry-head"><div><div class="eyebrow"><span class="dash"></span> 今日值日单</div><h2 id="day-title"></h2></div><div class="days" role="group" aria-label="选择手账页"></div></div>
+<p id="day-story" class="intro-line"></p><div id="list" class="cards"></div>
+<div class="foot"><span>✎ 满满的校园手账</span><span id="foot-note"></span></div></section>
+<section id="work" hidden><div class="work-rail"><button id="back" class="link-btn">← 回手账</button><span id="work-page"></span></div>
+<article class="sheet"><header class="sheet-header"><div id="work-icon"></div><div><div class="eyebrow" id="work-label"></div><h1 id="work-title" tabindex="-1"></h1></div></header><div id="puzzle"></div><div class="coach"><button id="hint" class="link-btn">✦ 给我一条提示</button><button id="help-step" class="link-btn" hidden>♡ 一起做一步</button><p id="feedback" role="status" aria-live="polite"></p><small id="gentle-note" hidden>不着急，提示可以再点一次。想换个思路，也可以先回手账休息。</small></div></article></section>
+</main>
+<dialog id="dialog"><div id="dialog-body"></div></dialog>
+<script>/* Original vector illustrations for the class diary. */
+window.ClassArt = (() => {
+  const line='stroke="#473f38" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"';
+  const svg=(v,s)=>'<svg aria-hidden="true" focusable="false" viewBox="'+v+'" xmlns="http://www.w3.org/2000/svg">'+s+'</svg>';
+  const book=svg('0 0 48 48','<g '+line+'><path fill="#ffda91" d="M7 8q11-3 17 3 9-5 17-2l-1 28q-9-1-17 4-8-5-17-3z"/><path fill="#fff2cc" d="m11 5 13 3 13-4-1 28-13 5-13-4z"/><path fill="none" d="m24 8-1 28m-9-23 6 2m-6 6 5 1m8-9 6-2m-6 9 6-2"/></g>');
+  const sprig='<g stroke="#477958" stroke-width="2" fill="#7e9762"><path fill="none" d="M0 0q1-18 11-29"/><path d="M3-9q-15-2-12-12 11 1 12 12m2-8q-8-6-5-14 8 3 5 14m1 4q14-9 18-3-3 8-18 8m4-17q2-13 9-11 3 6-9 11"/></g>';
+  const cloud=(x,y,s)=>'<path transform="translate('+x+' '+y+') scale('+s+')" d="M0 20q5-9 17-6 4-18 22-11 7-9 18-1 5 4 6 10 15-1 19 7z" fill="#fff9df"/>';
+  const pine=(x,y,s,color)=>'<g transform="translate('+x+' '+y+') scale('+s+')"><path d="M0 3v57" stroke="#816d53" stroke-width="6"/><path d="M0-45-21-7h9l-21 29q27 10 64 0L12-6h9z" fill="'+color+'"/></g>';
+  const windows=(x,y,n)=>Array.from({length:n},(_,i)=>'<g transform="translate('+(x+i*31)+' '+y+')"><rect width="18" height="24" rx="2" fill="#5d8f8c" stroke="#655846" stroke-width="1.5"/><path d="M9 1v22M1 11h16" stroke="#ffecc3" stroke-width="2"/></g>').join('');
+  function kid(x,y,s,type,shirt,skin) {
+    const hair=['#55443c','#483d39','#654539'][type];
+    const face='<path d="M-24-53q0-29 26-28 24 2 23 31 0 25-22 28-22-1-27-31z" fill="'+skin+'"/><path fill="'+hair+'" d="'+[
+      'M-25-46q-8-33 14-40 20-8 34 8 7 10 3 29-8-8-12-21-9 13-36 15z',
+      'M-25-45q-9-26 1-35l-6-1 11-8-1-7 10 7q21-7 33 9 9 11 4 29l-9-13-4 7-7-13q-9 10-26 10z',
+      'M-24-43q-10-32 7-43 24-13 41 8 10 19 3 37l-7-11-4-17-5 11-3-7-6 9-3-6q-7 6-17 7z'
+    ][type]+'"/><g fill="#493d35" stroke="none"><ellipse cx="-8" cy="-48" rx="2.1" ry="3.3"/><ellipse cx="11" cy="-48" rx="2.1" ry="3.3"/></g><g fill="#e39c83" stroke="none"><ellipse cx="-16" cy="-40" rx="5" ry="2.8"/><ellipse cx="17" cy="-39" rx="5" ry="2.8"/></g><path d="M-3-39q5 6 11-1" fill="none" stroke-width="1.8"/>';
+    const tails=type===0?'<g fill="'+hair+'"><path d="M-17-67q-13-20-24-6-4 12 10 26l6 9q8-16-1-28z"/><path d="M18-69q16-18 24-1 4 10-7 23l-9 6q-7-16 4-25z"/></g><g fill="#dd805f"><circle cx="-25" cy="-68" r="4"/><circle cx="25" cy="-68" r="4"/></g>':'';
+    return '<g transform="translate('+x+' '+y+') scale('+s+')" '+line+'><ellipse cx="1" cy="68" rx="32" ry="6" fill="#60794d" opacity=".28" stroke="none"/><path fill="#656878" d="m-17 23 16 1 1 31-12 4zM3 25l15-2 5 32-12 2z"/><path fill="#433f4f" d="m-13 55 14-1q3 4-1 10l-23 2q-3-5 10-11zm24-1 13-2q0 5 8 8l1 5-21-1z"/><rect x="-27" y="-22" width="24" height="50" rx="8" fill="#dc9559"/><path fill="'+shirt+'" d="M-12-26q11-5 25 0 10 3 17 15l-10 7 2 31q-20 8-42-1l2-28-10-5q5-14 16-19z"/><path fill="#fff2cf" d="m-10-25 11-2 13 1-5 10-8-6-6 7z"/><path fill="#db735d" d="m1-21 4 3-3 11-4-2z"/><path d="M-27-9q-8 17-5 23 5 7 11-1l4-15" fill="'+skin+'"/>'+tails+face+
+    (type===0?'<g transform="rotate(-11)"><path fill="#f2c16b" d="M4-6h23v30H4z"/><path d="M9 1h12m-12 5h8" stroke="#a17e4a"/></g><path fill="'+skin+'" d="M29-12q9 12 2 20-7 7-21 6-8-3-4-8l15-2-2-9z"/>':'<path fill="'+skin+'" d="m28-12 6 13 9-5q6-3 8 2 1 5-6 9-9 7-14 5-6-3-13-15z"/>')+'</g>';
+  }
+  const scene=svg('0 0 540 292',
+    '<defs><pattern id="dotsSc" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx=".9" cy=".9" r=".7" fill="#546354" opacity=".27"/></pattern></defs>'+
+    '<path fill="#f5dfaf" d="M12 200Q-4 129 62 113q29-49 95-47 41-62 121-42 68-44 128 12 94-6 112 76 28 55-11 110z"/>'+
+    '<circle cx="383" cy="67" r="25" fill="#f4ba62"/><g stroke="#d9a04d" stroke-width="2" stroke-linecap="round"><path d="m383 31 1-6m27 19 5-4m1 28 7 1m-67-23-5-4"/></g>'+
+    cloud(63,85,.6)+cloud(204,45,.55)+cloud(424,73,.78)+
+    '<path d="M14 183q25-49 61-38 32-57 82-24 65-19 105 17 64-61 138-28 84-25 126 69v33H14z" fill="#b9c18d"/><path d="M13 194q66-37 140-23 102-8 160 8 155-37 214 3v42L20 229z" fill="#8ca878"/>'+
+    pine(62,150,.68,'#729175')+pine(455,148,.55,'#799977')+pine(484,147,.83,'#61866d')+
+    '<g transform="translate(57 55)" '+line+'><path d="M31 92h235v64H31z" fill="#edc693"/><path d="m20 92 21-27h221l15 27z" fill="#ba7359"/><path d="M22 94h254" stroke="#865740" stroke-width="4"/>'+windows(44,106,3)+windows(191,106,2)+
+    '<path d="M108 63h73v95h-73z" fill="#f7dca6"/><path d="m99 64 46-39 46 39z" fill="#a95f4f"/><path d="m111 65 34-28 32 28" fill="none" stroke="#d79369"/><circle cx="144" cy="78" r="13" fill="#fff1cc"/><path d="M144 69v9l6 3" fill="none"/><path d="M129 151v-28q14-25 31 0v28z" fill="#59827e"/><path d="M145 126v22" stroke="#ead4a5"/><path d="M145 25V4" fill="none"/><path d="M146 4q10-6 22 0-8 7-22 7z" fill="#de8263"/></g>'+
+    '<path d="M9 211q51-39 107-13 87-10 155 6 110-35 188-19 54 5 76 37-13 41-112 45-149 15-283 3Q17 271 9 235z" fill="#91aa77"/><path d="M24 238q79 7 134-16t99-20q-35 21-69 43-24 17-56 26-71-3-108-33z" fill="#e6bf88"/><path d="M327 237q79-20 157-11" fill="none" stroke="#709366" stroke-width="2"/><path d="M9 221q57-27 113-17l-11 12Q40 217 9 235zm176 34q162 21 318-14-34 39-195 34-74 0-123-5z" fill="url(#dotsSc)"/>'+
+    kid(290,188,.78,1,'#86aaa1','#eab992')+kid(400,201,.73,2,'#e3aa84','#f5cfaa')+kid(339,201,.96,0,'#e6af64','#f4c99f')+
+    '<g transform="translate(75 247)">'+sprig+'</g><g transform="translate(475 251) scale(.8)">'+sprig+'</g><g fill="#fff1be" stroke="#b69151" stroke-width="1.2"><path d="m44 230 3-6 3 5 5 2-5 2-3 5-2-6-4-2zm397 16 3-5 3 4 4 2-4 1-3 5-2-5-4-1z"/></g>'+
+    '<g transform="translate(406 32) rotate(-10)" '+line+'><path fill="#fff7d8" d="m0 0 47-9-21 25-10-10-8 4z"/><path d="m16 6 23-11-29 15" fill="none"/></g><path d="M402 38q-32-11-46 3t-5 16q11-1 3-11-13-9-28 2" fill="none" stroke="#8f9181" stroke-dasharray="4 5" stroke-width="1.5"/>');
+  const motifs={
+    schedule:'<path fill="#9fb9a7" d="m33 20 77-8 6 62-76 8z"/><g transform="rotate(5 82 47)"><rect x="46" y="12" width="75" height="60" rx="4" fill="#fff4d5"/><path d="M46 26h75V17q0-5-5-5H51q-5 0-5 4z" fill="#83a99c"/><g stroke="#8d9782" stroke-width="1"><path d="M53 38h60m-60 12h60m-59 12h60m-39-30v32m20-32v32"/></g><g stroke-width="4"><path d="M58 8v9m17-10v10M94 7v10m15-10v10"/></g><path d="m57 45 4 3 7-7m12 16 4 3 6-7" fill="none" stroke="#428075"/></g><g transform="rotate(30 125 45)"><path d="M122 14h8v51l-4 9-4-9z" fill="#e6ac62"/><path d="M122 62h8l-4 12z" fill="#fae3b3"/></g>',
+    shop:'<g transform="rotate(-13 63 45)"><path d="M25 32h59v43H25z" fill="#d48273"/><path d="M28 26h60v42H28z" fill="#8bada3"/><path d="M32 20h62v42H32z" fill="#efbe7a"/><path d="M38 26h49v29H38z" fill="#fff2ce" stroke-dasharray="3 3"/><path d="m56 42 7-7 6 5 8-7-3 16-20 2z" fill="#8da38e"/></g><g transform="translate(102 23) rotate(15)"><rect width="15" height="46" rx="4" fill="#f6ecd2"/><path d="M0 7h15V0H0z" fill="#95aa9c"/><path d="M0 32h15v8H0z" fill="#e19e6e"/></g><g fill="#efbd64"><ellipse cx="111" cy="67" rx="16" ry="9"/><ellipse cx="111" cy="63" rx="16" ry="9"/><ellipse cx="129" cy="55" rx="13" ry="8"/></g><path fill="none" stroke="#ae824b" d="M107 63h8m10-8h8"/>',
+    route:'<path fill="#f8efcc" d="m24 23 32-10 34 10 37-9 8 51-39 10-34-10-32 9z"/><path fill="#c2cca1" d="m56 13 34 10 6 52-34-10z"/><path fill="none" stroke="#9cafa1" d="m35 35 24-8 28 10 25-8m-61 28 8-23 16 2 5 16 16 2 21-7"/><path d="M44 54q10-21 25-9t34-5" fill="none" stroke="#b87555" stroke-dasharray="3 4"/><circle cx="43" cy="55" r="4" fill="#719687"/><path fill="#d78169" d="M97 27q-5-12 6-15 11-2 13 8 1 7-8 20z"/><circle cx="106" cy="22" r="3" fill="#ffe6ae"/>'
+  };
+  const art=k=>svg('0 0 160 88','<ellipse cx="80" cy="73" rx="56" ry="7" fill="#685844" opacity=".12"/><g '+line+'>'+motifs[k]+'</g><g fill="#fff9df"><path d="m20 13 2 4 4 1-4 2-2 4-1-4-4-2 4-1zm119 17 2 3 3 1-3 1-2 4-1-3-3-2 3-1z"/></g>');
+  return {book,scene,art};
+})();
+
+(() => {
+  const courses = [
+    ['语文','#fce3db','#93412f','<path d="M3 5q5-2 9 1 4-3 9-1v13q-5-2-9 1-4-3-9-1zM12 6v13"/>'],
+    ['数学','#daf0e5','#31644f','<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M6 8h12M6 12h12M6 16h12" /><path stroke-width="4" d="M8 8h2m3 4h2m-6 4h2"/>'],
+    ['美术','#ffe9ac','#815b17','<path d="M19 4c-4 1-8 6-10 10l3 2c4-3 8-8 7-12zM9 14c-5-1-3 5-6 5 4 3 9 1 9-3"/>'],
+    ['音乐','#e9e0fb','#6e498b','<path d="M8 16V6l12-2v10M8 9l12-2"/><ellipse cx="5.5" cy="17.5" rx="3" ry="2.6"/><ellipse cx="17.5" cy="15.5" rx="3" ry="2.6"/>'],
+    ['体育','#dcecf8','#386887','<circle cx="12" cy="12" r="9"/><path d="M4 8q9 0 14 10M7 19Q10 9 19 6M3 13q5 1 6 7m6-17q0 6 6 7"/>'],
+    ['科学','#f1e8d7','#79552e','<path d="M9 3h6m-5 1v6L5 18q-1 2 2 2h10q3 0 2-2l-5-8V4M8 15h8"/><circle cx="12" cy="17" r=".5"/>']
+  ];
+  const ord = ['一','二','三','四','五'];
+  function shuffle(list, rng) {
+    list=list.slice();
+    for(let i=list.length-1;i>0;i--){let j=Math.floor(rng()*(i+1));[list[i],list[j]]=[list[j],list[i]];}
+    return list;
+  }
+  function orders(list){return list.length?list.flatMap(v=>orders(list.filter(x=>x!==v)).map(rest=>[v,...rest])):[[]];}
+  function fit(row,[kind,a,b]) {
+    const x=row.indexOf(a), y=row.indexOf(b);
+    if(kind==='slot')return x===b;
+    if(kind==='before')return x<y;
+    if(kind==='next')return x+1===y;
+    return Math.abs(x-y)===(kind==='beside'?1:2);
+  }
+  function line([kind,a,b]) {
+    const A=courses[a][0], B=courses[b][0];
+    if(kind==='slot')return A+'是第'+ord[b]+'节。';
+    if(kind==='before')return A+'比'+B+'早上课。';
+    if(kind==='next')return A+'一上完，下一节就是'+B+'。';
+    if(kind==='beside')return A+'和'+B+'挨在一起。';
+    return A+'和'+B+'中间隔了一节课。';
+  }
+  function make(level,rng){
+    const n=level+2, answer=shuffle(courses.map((_,i)=>i),rng).slice(0,n), all=orders(answer);
+    let rules=[];
+    if(level===1){
+      let k=Math.floor(rng()*n), rest=answer.filter((_,i)=>i!==k);
+      rules=[['slot',answer[k],k],['before',...rest]];
+    }else{
+      let pool=[];
+      answer.forEach((a,i)=>{
+        if(level===2)pool.push(['slot',a,i]);
+        for(let j=i+1;j<n;j++){
+          let b=answer[j];pool.push(['before',a,b]);
+          if(j===i+1)pool.push(['beside',a,b],['next',a,b]);
+          if(j===i+2)pool.push(['gap',a,b]);
+        }
+      });
+      pool=shuffle(pool,rng);
+      const first=pool.find(r=>r[0]===(level===3?'gap':'next')); rules.push(first);
+      let possibilities=all.filter(row=>fit(row,first));
+      for(let i=1;i<(level===2?3:5)&&possibilities.length>1;i++){
+        const candidates=pool.map(r=>[r,possibilities.filter(row=>fit(row,r))]).filter(([r,list])=>list.length<possibilities.length);
+        if(!candidates.length)break;
+        candidates.sort(([ra,a],[rb,b])=>a.length-b.length || Number(rules.some(r=>r[0]===ra[0]))-Number(rules.some(r=>r[0]===rb[0])));
+        const [r,list]=candidates[0];rules.push(r);possibilities=list;
+      }
+      rules=shuffle(rules,rng);
+    }
+    let deck=shuffle(answer,rng);
+    if(rules.every(r=>fit(deck,r)))deck=[...deck.slice(1),deck[0]];
+    if(rules.every(r=>fit(deck,r)))deck=all.find(row=>!rules.every(r=>fit(row,r)));
+    return {n,deck,rules,valid:all.filter(row=>rules.every(r=>fit(row,r)))};
+  }
+  const style=`
+  .sc-pins{list-style:none;margin:0;padding:0;display:grid;gap:5px}.sc-pins li{display:flex;align-items:baseline;gap:8px}
+  .sc-pins i{font-style:normal;display:inline-grid;place-items:center;flex:none;width:21px;height:21px;border-radius:50%;background:#fae9af;color:#655023;font-size:12px;font-weight:800}
+  .sc-board{margin:12px 0;padding:12px;border:1.5px solid #bbd1ba;border-radius:14px;background:repeating-linear-gradient(0deg,transparent,transparent 17px,#a9c9ad25 18px),#f0f5e4}
+  .sc-board h3,.sc-deck h3{margin:0 0 7px;font-size:14px;color:#435e4a;letter-spacing:.07em}.sc-slots,.sc-list{display:flex;flex-wrap:wrap;gap:7px}
+  .sc-slot{flex:1 1 50px;min-height:64px;border:1.5px dashed #a7bca1;border-radius:9px;padding:5px 2px;background:#fbfcf4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;color:#435e4a;font:inherit}
+  .sc-slot.is-next{outline:2px solid #3a7964;outline-offset:0}.sc-slot small{font-size:11px;line-height:1.3}.sc-slot b{font-size:15px;display:flex;align-items:center;gap:3px;white-space:nowrap}
+  .sc-sticker{font:inherit;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:43px;padding:5px 10px;border-radius:9px;border:1.5px solid currentColor;box-shadow:0 2px 0 #4d5e4b28;cursor:pointer}
+  .sc-sticker:disabled{opacity:.44;cursor:default;box-shadow:none}.sc-icon{width:18px;height:18px;flex:none}.sc-deck{margin:12px 0}.sc-slot:focus-visible,.sc-sticker:focus-visible{outline:3px solid #245450;outline-offset:3px}
+  @media(max-width:500px){.sc-board{padding:8px}.sc-slots{gap:4px}.sc-slot{flex-basis:38px}.sc-slot b{display:grid;justify-items:center;font-size:14px}.sc-sticker{padding:4px 7px}.sc-slot .sc-icon{width:15px;height:15px}}
+  `;
+  function badge(id){
+    const [name,,,path]=courses[id];
+    return '<svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">'+path+'</svg>'+name;
+  }
+  (window.Puzzles ||= {}).schedule=(host,ctx)=>{
+    const {n,deck,rules,valid}=make(ctx.level,ctx.rng);
+    let row=Array(n).fill(null),target=0,history=[],done=false;
+    host.innerHTML='<style>'+style+'</style><p class="puzzle-intro">韩乐凡把课程贴带来了！照着线索，把它们贴回班里的课表。</p><ol class="clues sc-pins">'+rules.map((r,i)=>'<li class="clue" data-rule="'+r.join(':')+'"><i>'+ (i+1)+'</i><span>'+line(r)+'</span></li>').join('')+'</ol><div class="sc-board"><h3>我的课表</h3><div class="sc-slots">'+row.map((_,i)=>'<button type="button" class="sc-slot" data-slot="'+i+'"><small>第'+ord[i]+'节</small><b></b></button>').join('')+'</div></div><div class="sc-deck"><h3>点课程贴，放到绿框里</h3><div class="sc-list">'+deck.map(id=>'<button type="button" class="sc-sticker" data-course="'+id+'" style="background:'+courses[id][1]+';color:'+courses[id][2]+'">'+badge(id)+'</button>').join('')+'</div></div><div class="actions"><button type="button" class="chip" data-act="undo">撤回一步</button><button type="button" class="primary" data-act="check">检查课表</button></div>';
+    const slots=[...host.querySelectorAll('[data-slot]')],stickers=[...host.querySelectorAll('[data-course]')],undo=host.querySelector('[data-act="undo"]');
+    function paint(){
+      slots.forEach((b,i)=>{const id=row[i];b.classList.toggle('is-next',i===target&&id===null);b.style.background=id===null?'':courses[id][1];b.style.color=id===null?'':courses[id][2];
+        b.lastElementChild.innerHTML=id===null?'＋':badge(id);b.setAttribute('aria-label','第'+ord[i]+'节，'+(id===null?'空，点选这个位置':courses[id][0]+'，点一下取下'));});
+      stickers.forEach(b=>b.disabled=row.includes(Number(b.dataset.course)));undo.disabled=!history.length;
+    }
+    function remember(){history.push([row.slice(),target]);}
+    function hint(){
+      const matches=valid.filter(v=>row.every((id,i)=>id===null||id===v[i]));
+      if(!matches.length){
+        let possible=valid;
+        for(let i=0;i<n;i++)if(row[i]!==null){
+          possible=possible.filter(v=>v[i]===row[i]);if(!possible.length)return '前面几张贴纸合起来有点冲突。先取下第'+ord[i]+'节的'+courses[row[i]][0]+'，再看看线索。';
+        }
+      }
+      if(row.every(x=>x!==null))return '每节课都贴好了，试试「检查课表」吧。';
+      const fixed=row.findIndex((id,i)=>id===null&&matches.every(v=>v[i]===matches[0][i]));
+      if(fixed>=0)return '先贴一个确定的位置：第'+ord[fixed]+'节可以放'+courses[matches[0][fixed]][0]+'。再用其他线索推下一节。';
+      const i=row.indexOf(null);return '试一种排法：第'+ord[i]+'节可以放'+courses[matches[0][i]][0]+'。';
+    }
+    function onClick(e){
+      const b=e.target.closest('button');if(!b||!host.contains(b)||b.disabled||done)return;
+      if(b.hasAttribute('data-slot')){const i=Number(b.dataset.slot);if(row[i]!==null){remember();row[i]=null;}target=i;paint();}
+      else if(b.hasAttribute('data-course')){if(target<0)return;remember();row[target]=Number(b.dataset.course);target=row.indexOf(null);paint();if(target>=0)stickers.find(x=>!x.disabled)?.focus({preventScroll:true});else host.querySelector('[data-act="check"]').focus({preventScroll:true});}
+      else if(b.dataset.act==='undo'){if(history.length){[row,target]=history.pop();paint();}}
+      else if(b.dataset.act==='check'){
+        if(row.includes(null))return ctx.feedback('还有'+row.filter(x=>x===null).length+'个空位。选一张课程贴放进去吧。');
+        const k=rules.findIndex(r=>!fit(row,r));
+        if(k>=0)return ctx.feedback('看看第'+ord[k]+'条线索：'+line(rules[k])+' 点课表上的课程，可以把它取下来换位置。');
+        done=true;ctx.win('课表贴好了！'+row.map(id=>courses[id][0]).join(' → ')+'。');
+      }
+    }
+    ctx.setHint(hint);paint();host.addEventListener('click',onClick);return ()=>host.removeEventListener('click',onClick);
+  };
+})();
+
+(() => {
+  'use strict';
+  const coins = [10, 5, 1]; // 用角计算，避免小数舍入。
+  const amounts = ['1元', '5角', '1角'];
+  const money = n => (n >= 10 ? Math.floor(n / 10) + '元' : '') + (n % 10 ? n % 10 + '角' : '') || '0元';
+  const sum = (v, weights = [1, 1, 1]) => v.reduce((n, x, i) => n + x * weights[i], 0);
+  function ways(wallet, target, count = null) {
+    const result = [];
+    for (let a = 0; a <= wallet[0]; a++) for (let b = 0; b <= wallet[1]; b++) {
+      const c = target - 10 * a - 5 * b;
+      if (c >= 0 && c <= wallet[2] && (count === null || a + b + c === count)) result.push([a, b, c]);
+    }
+    return result;
+  }
+  const goods = [
+    ['彩纸', '<path fill="#c67860" d="m11 20 32-10 7 29-32 9z"/><path fill="#f2bb62" d="m9 15 34-3 3 29-34 4z"/><path fill="#82b6ae" d="m12 8 31 5-4 30-31-5z"/><path fill="none" d="m16 16 18 3m-19 2 11 2"/>'],
+    ['胶棒', '<g transform="rotate(18 28 27)"><rect fill="#7687ae" x="17" y="5" width="19" height="11" rx="3"/><path fill="#f8e9bc" d="M18 16h17v27H18z"/><path fill="#85b9a5" d="M18 23h17v12H18z"/><path fill="#eca47f" d="M17 43h19v6H17z"/><path fill="none" d="M22 10h10m-10 17h9"/></g>'],
+    ['星星贴纸', '<path fill="#f6d0ab" d="m11 6 33 4-5 36-33-4z"/><path fill="#f6bd53" d="m23 12 2 4 5 1-4 3 1 5-5-3-4 2 1-5-3-4h5z"/><path fill="#eb927b" d="m31 29 2 3 4 1-3 2v5l-3-2-4 1 1-4-3-3h4z"/><circle fill="#7fb4ac" cx="17" cy="31" r="3"/>'],
+    ['铅笔', '<g transform="rotate(32 27 27)"><path fill="#e7a08a" d="M21 7a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v6H21z"/><path fill="#a6c5be" d="M21 12h12v5H21z"/><path fill="#f1ba54" d="M21 17h12v22l-6 11-6-11z"/><path fill="#f3d4ac" d="m21 39 6 11 6-11z"/><path fill="#455549" d="m25 46 2 4 2-4z"/><path fill="none" d="M26 19v17"/></g>'],
+    ['花纹胶带', '<ellipse fill="#d48a79" cx="27" cy="29" rx="18" ry="13"/><path fill="#efd49b" d="M9 24v7c0 8 9 13 19 13s17-6 17-13v-7z"/><ellipse fill="#93bdaf" cx="27" cy="24" rx="18" ry="13"/><ellipse fill="#fff5dc" cx="27" cy="24" rx="8" ry="6"/><path fill="none" d="m14 34 4 4m4-2 4 5m5-6 3 4"/>']
+  ];
+  const css = `
+    .station-shop{color:inherit}
+    .shop-shelf,.shop-wallet{display:grid;gap:8px;margin:8px 0 12px}
+    .shop-shelf{grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}
+    .shop-product{display:flex;align-items:center;gap:8px;justify-content:center;border-bottom:3px solid #d6b791;border-radius:12px 12px 4px 4px;background:#f7eddc;padding:7px 4px}
+    .shop-product svg{width:44px;height:44px;flex:0 0 auto}
+    .shop-product strong,.shop-product small{display:block;line-height:1.4}.shop-product small{color:#744924;font-weight:700;font-size:14px}
+    .shop-order{background:#fff7dc;border:1px dashed #c5a66e;border-radius:10px;padding:8px 12px;line-height:1.6;margin:10px 0;font-size:.94rem}
+    .shop-wallet{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .shop-stack{display:grid;gap:4px;text-align:center;align-content:start}
+    .shop-stack button{font:inherit;cursor:pointer}
+    .shop-give{border:1px solid #c9d6cb;background:#f6f8ed;color:#334a41;border-radius:13px;padding:8px 2px 6px;display:grid;justify-items:center;gap:5px;min-height:74px}
+    .shop-give:hover:not(:disabled){background:#eaf2e7}
+    .shop-give:disabled,.shop-back:disabled{opacity:.48;cursor:default}
+    .shop-coin{display:grid;place-items:center;border:2px solid #aaa999;outline:1px solid #dddac5;outline-offset:-5px;border-radius:50%;width:44px;height:44px;color:#4d524e;font-size:17px;font-weight:800;background:linear-gradient(135deg,#fffdf0,#d0d0bf);box-shadow:0 2px 0 #aaa999}
+    .shop-stack:nth-child(2) .shop-coin{border-color:#b28f44;outline-color:#dfc277;background:linear-gradient(130deg,#fff2ba,#e0b65e);color:#654921;box-shadow:0 2px 0 #ad8944}
+    .shop-give small{font-size:12px;font-weight:600}
+    .shop-back{font-size:13px!important;background:none;color:#496055;border:1px dashed #b9c8bd;border-radius:8px;min-height:34px;white-space:nowrap}
+    .shop-paid{border-left:4px solid #699d88;border-radius:5px;background:#eaf3e8;padding:8px 12px;margin:10px 0;font-size:.96rem}.shop-paid strong{color:#276149}
+    @media(max-width:420px){.shop-shelf,.shop-wallet{gap:5px}.shop-product{gap:2px}.shop-product svg{width:35px;height:35px}.shop-back{font-size:12px!important}}
+  `;
+  function shop(host, ctx) {
+    const level = ctx.level;
+    const pick = arr => arr[Math.floor(ctx.rng() * arr.length)];
+    const goodsCount = level === 1 ? 1 : 2;
+    const pool = [...goods], order = [];
+    for (let i = 0; i < goodsCount; i++) order.push(pool.splice(Math.floor(ctx.rng() * pool.length), 1)[0]);
+    const wallet = [2 + Math.floor(ctx.rng() * 2), 2 + Math.floor(ctx.rng() * 3), 5 + Math.floor(ctx.rng() * 4)];
+    const candidates = [];
+    for (let n = level === 1 ? 6 : level === 2 ? 13 : 18; n <= (level === 1 ? 18 : level === 2 ? 28 : 35); n++) {
+      const solutions = ways(wallet, n);
+      if (!solutions.length) continue;
+      if (level === 1) candidates.push([n, null]);
+      else for (const count of new Set(solutions.map(v => sum(v)))) {
+        if (count >= 3 && count <= (level === 2 ? 6 : 8)) candidates.push([n, count]);
+      }
+    }
+    const [target, count] = pick(candidates);
+    const coupon = level === 3 ? pick([5, 10]) : 0;
+    const first = goodsCount === 1 ? target : pick(Array.from({length: target + coupon - 9}, (_, i) => 5 + i));
+    const price = [first, target + coupon - first];
+    const paid = [0, 0, 0];
+    let finished = false;
+    const scene = ['韩乐凡要给手工角做一张小招牌，请你帮忙买材料。', '赵若妍正在装饰班级留言板，请你买齐这两样文具。', '满满和同学们要做一张立体贺卡。店主送了一张优惠券！'][level - 1];
+    host.innerHTML = `<section class="station-shop"><style>${css}</style><p class="puzzle-intro">${scene}</p>
+      <div class="shop-shelf">${order.map(([label, art], i) => `<div class="shop-product" data-price="${price[i]}"><svg aria-hidden="true" viewBox="0 0 54 54"><g stroke="#42564b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">${art}</g></svg><div><strong>${label}</strong><small>${money(price[i])}</small></div></div>`).join('')}</div>
+      <p class="shop-order" data-coupon="${coupon}" data-count="${count ?? ''}"><strong>购物单：</strong>${goodsCount === 1 ? '买 1 件' : '两件各买 1 个'}${coupon ? '，总价减去 <b>' + money(coupon) + '</b>' : ''}。付的钱要正好${count === null ? '。' : '，还要正好用 <b>' + count + ' 枚</b>硬币。'}</p>
+      <div class="shop-wallet" aria-label="零钱袋">${amounts.map((name, i) => `<div class="shop-stack"><button type="button" class="shop-give" data-give="${i}" aria-label="付一枚${name}硬币"><span class="shop-coin">${name}</span><small></small></button><button type="button" class="shop-back" data-back="${i}" aria-label="收回一枚${name}硬币"></button></div>`).join('')}</div>
+      <div class="shop-paid" aria-live="polite"></div><div class="actions"><button type="button" class="primary shop-submit">交给店主</button></div></section>`;
+    const gives = [...host.querySelectorAll('.shop-give')], backs = [...host.querySelectorAll('.shop-back')];
+    const tally = host.querySelector('.shop-paid'), submit = host.querySelector('.shop-submit');
+    const update = () => {
+      gives.forEach((el, i) => {
+        el.disabled = paid[i] >= wallet[i] || finished;
+        el.querySelector('small').textContent = '＋付一枚 · 剩' + (wallet[i] - paid[i]);
+        backs[i].textContent = '－收回 · 已付' + paid[i];
+        backs[i].disabled = paid[i] === 0 || finished;
+      });
+      tally.innerHTML = '柜台上：<strong>' + money(sum(paid, coins)) + '</strong>，共 <b>' + sum(paid) + ' 枚</b>硬币。';
+    };
+    gives.forEach((el, i) => { el.onclick = () => { if (!finished && paid[i] < wallet[i]) { paid[i]++; update(); } }; });
+    backs.forEach((el, i) => { el.onclick = () => { if (!finished && paid[i] > 0) { paid[i]--; update(); } }; });
+    const solutions = ways(wallet, target, count);
+    const hint = () => {
+      const total = sum(paid, coins), used = sum(paid);
+      if (total === target && (count === null || used === count)) return '金额和购物单都对上啦，把硬币交给店主吧。';
+      if (!used && level > 1) return '先把两张价签相加' + (coupon ? '，再减去优惠券的' + money(coupon) : '') + '。这次要付' + money(target) + '。记得数硬币！';
+      const distance = v => sum(v.map((x,i) => Math.abs(x - paid[i])));
+      const best = solutions.reduce((a, b) => distance(a) <= distance(b) ? a : b);
+      const excess = paid.findIndex((x,i) => x > best[i]);
+      if (excess >= 0) return '试试先收回一枚' + amounts[excess] + '硬币，给别的组合留个位置。';
+      const needed = best.findIndex((x,i) => x > paid[i]);
+      return '离' + money(target) + '还差' + money(target - total) + '。可以先付一枚' + amounts[needed] + '硬币。';
+    };
+    ctx.setHint(hint);
+    submit.onclick = () => {
+      if (finished) return;
+      const diff = target - sum(paid, coins), used = sum(paid);
+      if (diff !== 0) return ctx.feedback(diff > 0 ? '还少了' + money(diff) + '。看看零钱袋，可以补哪种硬币？' : '多付了' + money(-diff) + '。点「收回」拿回一枚，再试试。');
+      if (count !== null && used !== count) return ctx.feedback('金额正好！现在有' + used + '枚，购物单要' + count + '枚。试试把' + (used > count ? '几枚小硬币换成大硬币' : '大硬币换成几枚小硬币') + '。');
+      finished = true; submit.disabled = true; update();
+      ctx.win('你用' + used + '枚硬币付清了' + money(target) + '，把' + order.map(x => x[0]).join('和') + '带回了手工角。');
+    };
+    update();
+  }
+  (window.Puzzles ||= {}).shop = shop;
+})();
+
+(() => {
+  const bag = window.Puzzles ||= {};
+  const directions = [[0, -1, "上"], [1, 0, "右"], [0, 1, "下"], [-1, 0, "左"]];
+  function around(m, i) {
+    const x = i % m.n, y = Math.floor(i / m.n);
+    return directions.flatMap(([dx,dy]) => {
+      const a=x+dx,b=y+dy,j=b*m.n+a;
+      return a>=0 && a<m.n && b>=0 && b<m.n && !m.walls.includes(j) ? [j] : [];
+    });
+  }
+  function mark(m, i) { const k=m.stops.indexOf(i); return k<0 ? 0 : 1<<k; }
+  function plan(m, i=m.start, mask=0) {
+    const goalMask=(1<<m.stops.length)-1, q=[[i,mask,[]]], seen=new Set([i+":"+mask]);
+    for (let p=0;p<q.length;p++) {
+      const [pos,bits,trail]=q[p];
+      if(pos===m.goal && bits===goalMask) return trail;
+      for (const j of around(m,pos)) {
+        const b=bits|mark(m,j), key=j+":"+b;
+        if (!seen.has(key)) { seen.add(key); q.push([j,b,trail.concat(j)]); }
+      }
+    }
+    return null;
+  }
+  function board(level,rng) {
+    const n=level===3?5:4, slots=Array.from({length:n*n},(_,i)=>i);
+    for(let t=0;t<90;t++) {
+      const ids=slots.slice();
+      for(let i=ids.length-1;i>0;i--) {const j=Math.floor(rng()*(i+1)); [ids[i],ids[j]]=[ids[j],ids[i]];}
+      const m={n,start:ids.pop(),goal:ids.pop(),stops:ids.splice(0,level-1),walls:ids.slice(0,[0,3,3,5][level])};
+      const short=plan(m), direct=plan({...m,stops:[]});
+      if(short && direct && direct.length>=3 && short.length>=[0,4,6,8][level] && (level===1 || short.length>=direct.length+2)) return m;
+    }
+    return n===5 ? {n,start:20,goal:4,stops:[0,24],walls:[7,11,13,17,18]} :
+      {n,start:12,goal:3,stops:level===2?[0]:[],walls:[5,7,10]};
+  }
+  const art={
+    start:'<path fill="#e5a361" d="M6 31V14L20 6l14 8v17z"/><path fill="#b35b49" d="M2 15 20 3l18 12-2 3L20 8 4 18z"/><path fill="#fff2c9" d="M10 18h5v6h-5zm15 0h5v6h-5z"/><path fill="#587d7e" d="M17 22h6v9h-6z"/>',
+    goal:'<path fill="#ebd2a0" d="M4 15h32v18H4z"/><path fill="#618b82" d="M2 16 8 9h24l6 7z"/><path fill="#d48b65" d="M14 12V7l6-5 6 5v5z"/><circle cx="20" cy="8" r="2.4" fill="#fff7d6"/><path fill="#638481" d="M8 20h5v5H8zm20 0h5v5h-5zm-11 2h7v11h-7z"/>',
+    stop0:'<path fill="#f6bb6a" d="M8 7l23-2 3 26-23 4z"/><path fill="#fff5d5" d="m11 10 2 22 19-3-2-21z"/><path fill="#e59052" d="m12 8 19-2 2 22-20 3z"/><path d="m17 14 11-1m-11 4 8-1" stroke="#fff0cd" stroke-width="2"/>',
+    stop1:'<path fill="#9f93ce" d="M6 8l24-2 4 25-24 4z"/><path fill="#faf2df" d="m10 12 2 20 20-3-3-18z"/><path fill="#8b83b9" d="m10 8 20-2 3 21-20 4z"/><path fill="#fff6d8" d="m21 11 1.4 3.3 3.5.4-2.5 2.4.7 3.5-3.1-1.7-3.2 1.7.7-3.5-2.5-2.4 3.4-.4z"/>',
+    wall:'<ellipse cx="20" cy="29" rx="15" ry="5" fill="#87ac79"/><path d="M14 29V17m11 12V14m-11 9-5-3m16 3 4-4" fill="none" stroke="#527d63" stroke-width="2.2"/><path fill="#efac85" d="M13 11q3-3 4 1 5-1 3 4 3 3-2 4-1 5-5 2-4 3-5-1-5 0-3-4-2-4 2-4 1-4 6-2z"/><circle cx="13" cy="16" r="2.3" fill="#fff0a6"/><circle cx="25" cy="12" r="4.4" fill="#fff1a6"/>',
+    player:'<path fill="#e6ae3e" d="M9 15q0-10 11-10t11 10v13q0 4-4 4H13q-4 0-4-4z"/><path d="M17 7V5q3-4 7 0v2" fill="none" stroke="#a26c39" stroke-width="2"/><path d="M10 18q8 4 20 0v9q0 3-4 3H14q-4 0-4-3z" fill="#d18643"/><path d="M15 23h11" stroke="#ffe19a" stroke-width="2"/><circle cx="24" cy="11" r="2" fill="#fbefb1"/>'
+  };
+  const pic=k=>'<svg aria-hidden="true" viewBox="0 0 40 38">'+art[k]+'</svg>';
+  const names=["韩乐凡","赵若妍"];
+  const style=`
+  .rt {--rt-ink:#385853}.rt .rt-head,.rt .rt-stage {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .rt .rt-head {margin:8px 0;justify-content:space-between}.rt .rt-meter,.rt .rt-object {font-weight:750;font-size:.86rem;padding:5px 9px;border-radius:9px;background:#efe8d4;color:#546453}
+  .rt .rt-object {background:#f6e5ce}.rt .rt-object.got{background:#d9eddd;color:#226449}
+  .rt .rt-map {width:min(100%,395px);margin:12px auto;border:7px solid #cab58e;border-radius:15px;background:#d7ccb0;box-shadow:inset 0 2px 5px #9b81604a,0 3px 0 #928469;box-sizing:border-box}
+  .rt .rt-grid {position:relative;display:grid;grid-template-columns:repeat(var(--n),1fr);grid-auto-rows:1fr;aspect-ratio:1;isolation:isolate;overflow:hidden;border-radius:7px}
+  .rt .rt-cell {position:relative;display:grid;align-content:center;justify-items:center;gap:0;min-width:0;min-height:0;padding:0;color:var(--rt-ink);border:2px solid #d5cbb4;border-radius:6px;background-color:#f4ecd8;cursor:pointer;box-shadow:none;transform:none;font:inherit;touch-action:manipulation}
+  .rt .rt-cell:nth-of-type(even) {background-color:#f0e8d3}.rt .rt-cell.rt-wall {background:#dce5bd}.rt .rt-cell.rt-near {border-color:#679a89;border-style:dashed}
+  .rt .rt-cell.rt-here {background:#fbe8a6;border-color:#ac7a38}.rt .rt-cell:focus-visible{outline:3px solid #295e8e;outline-offset:-4px}
+  .rt .rt-cell svg,.rt .rt-cell span{position:relative;z-index:2}.rt .rt-cell svg{width:min(64%,44px);height:auto;filter:drop-shadow(0 2px 0 #74694f26)}
+  .rt .rt-cell span{background:#fff8e5;border-radius:6px;padding:1px 3px;font-size:clamp(10px,2.6vw,13px);font-weight:800;line-height:1.18;white-space:nowrap}
+  .rt .rt-cell.rt-road:empty::before{content:"";width:5px;height:5px;border-radius:50%;background:#c8bda8}
+  .rt .rt-trace {position:absolute;inset:0;height:100%;width:100%;pointer-events:none;z-index:1}.rt .rt-trace polyline {stroke:#ba8657;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;fill:none;opacity:.82}
+  .rt .rt-note {text-align:center;color:#52675c;font-size:.88rem;margin:6px 0 11px}.rt .actions {justify-content:center}
+  `;
+  bag.route=function(host,ctx) {
+    const level=ctx.level,m=board(level,ctx.rng),best=plan(m).length, cap=level===1?Infinity:best+(level===2?2:0);
+    const path=[m.start], all=(1<<m.stops.length)-1;
+    let done=false;
+    host.innerHTML='<style>'+style+'</style><section class="rt" aria-label="校园送作业地图"><p class="puzzle-intro">'+
+      (level===1?'上课铃快响了！把教室里的作业本送到办公室。':level===2?'韩乐凡的作业还没收。先去拿他的本子，再一起送到办公室。':'韩乐凡和赵若妍各有一本作业。先找谁都可以，想一条最省步数的路！')+
+      '</p><div class="rt-head"><div class="rt-stage"></div><span class="rt-meter" aria-live="polite"></span></div><div class="rt-map"><div class="rt-grid" role="group" aria-label="校园地图，可用方向键移动" style="--n:'+m.n+'"></div></div><p class="rt-note">点身边带虚线的格子，一步走一格。花坛不能踩。</p><div class="actions"><button type="button" class="chip rt-undo">↶ 撤一步</button></div></section>';
+    const grid=host.querySelector(".rt-grid"),meter=host.querySelector(".rt-meter"),stage=host.querySelector(".rt-stage"),undo=host.querySelector(".rt-undo");
+    function type(i) {
+      if (i===m.start) return ["start","教室"]; if(i===m.goal) return ["goal","办公室"];
+      if(m.walls.includes(i)) return ["wall","花坛"]; const k=m.stops.indexOf(i);
+      return k<0 ? ["road","小路"] : ["stop"+k,names[k]];
+    }
+    const cells=Array.from({length:m.n*m.n},(_,i)=>{
+      const b=document.createElement("button"); b.type="button"; b.dataset.pos=i; grid.appendChild(b);
+      b.onclick=()=>move(i); return b;
+    });
+    grid.insertAdjacentHTML("beforeend",'<svg class="rt-trace" aria-hidden="true" viewBox="0 0 '+(m.n*10)+' '+(m.n*10)+'"><polyline/></svg>');
+    const trace=grid.querySelector("polyline");
+    function bits(){return path.reduce((b,i)=>b|mark(m,i),0)}
+    function draw(){
+      const last=path[path.length-1],b=bits(),adj=around(m,last);
+      cells.forEach((el,i)=>{
+        const [k,name]=type(i), here=i===last, visited=!!(b&mark(m,i));
+        el.className="rt-cell rt-"+k+(here?" rt-here":"")+(adj.includes(i) && !done?" rt-near":"");
+        el.setAttribute("aria-label",(Math.floor(i/m.n)+1)+"行"+(i%m.n+1)+"列，"+name+(visited?"，已取本":"")+(here?"，满满在这里":""));
+        el.innerHTML=(here?pic("player"):k==="road"?"":pic(k))+(here||k!=="road"&&k!=="wall"?"<span>"+(here?"满满":name+(visited?" ✓":""))+"</span>":"");
+      });
+      stage.innerHTML=m.stops.length ? m.stops.map((_,i)=>'<span class="rt-object '+((b>>i)&1?"got":"")+'">'+(((b>>i)&1)?"✓ ":"○ ")+names[i]+'的本子</span>').join("") : '<span class="rt-object">终点：办公室</span>';
+      meter.textContent="已走 "+(path.length-1)+" 步"+(Number.isFinite(cap)?" ／ 最多 "+cap+" 步":""); undo.disabled=path.length<2 || done;
+      trace.setAttribute("points",path.map(i=>((i%m.n)*10+5)+","+(Math.floor(i/m.n)*10+5)).join(" "));
+    }
+    function move(i){
+      if(done)return;
+      const last=path[path.length-1];
+      if(i===last){ctx.feedback("黄色书包就是满满。点旁边带虚线的小路继续走。");return;}
+      if(m.walls.includes(i)){ctx.feedback("这里种着花，试试绕着花坛走。");return;}
+      if(!around(m,last).includes(i)){ctx.feedback("一步只能上下左右走一格。先点紧挨着书包的格子。");return;}
+      if(path.length-1>=cap){ctx.feedback("步数刚好用完了。点「撤一步」，看看哪里可以少绕一圈。");return;}
+      const before=bits(); path.push(i); const b=bits(); done=i===m.goal && b===all; draw();
+      if(done){ctx.win("满满走了 "+(path.length-1)+" 步，把"+(m.stops.length?"大家的":"班里的")+"作业送到了办公室！");return;}
+      if(path.length-1===cap){ctx.feedback("步数用完了，作业还没送齐。点「撤一步」，找一段更短的路。");return;}
+      if(before!==b)ctx.feedback("拿到"+names[m.stops.indexOf(i)]+"的本子啦！"+(b===all?"现在去办公室。":"再去找另一位同学。"));
+      else if(i===m.goal)ctx.feedback("办公室到了，但还少一本作业。先去找没有打勾的同学。".replace("还少一本",all===3&&b===0?"还少两本":"还少一本"));
+      else ctx.feedback("");
+    }
+    undo.onclick=()=>{if(done||path.length<2)return;path.pop();draw();ctx.feedback("退回了一格。换个方向试试看。");};
+    grid.onkeydown=e=>{
+      const d={ArrowUp:0,ArrowRight:1,ArrowDown:2,ArrowLeft:3}[e.key]; if(d===undefined||done)return;
+      e.preventDefault();const last=path[path.length-1],x=last%m.n+directions[d][0],y=Math.floor(last/m.n)+directions[d][1];
+      if(x<0||x>=m.n||y<0||y>=m.n){ctx.feedback("这里是校园边界，试试另一个方向。");return;}
+      move(y*m.n+x);if(!done)cells[path[path.length-1]].focus({preventScroll:true});
+    };
+    ctx.setHint(()=>{
+      const pos=path[path.length-1],p=plan(m,pos,bits());
+      if(!p?.length) return "看看办公室，确认作业都送到了。";
+      if(path.length-1+p.length>cap) return "照这条路走，剩下的步数不够。点「撤一步」，退到上一个岔路。";
+      const delta=p[0]-pos, dir=delta===1?"右":delta===-1?"左":delta>0?"下":"上";
+      return "下一步可以往"+dir+"走一格。"+(m.stops.length&&bits()!==all?"先惦记着还没收的本子。":"想一想：再往哪里走能靠近办公室？");
+    });
+    draw();
+  };
+})();
+
+(() => {
+  const drawings = {
+    flag: '<path fill="#e6a568" d="M8 10h48L32 55z"/><path d="M4 10h56"/><path fill="#f9edd2" d="m24 25 8-7 8 7-8 7z"/>',
+    flower: '<path d="M31 38v18m0-7q-14 2-14-8 10-2 14 8" fill="#91ad83"/><path fill="#e79d82" d="M31 14q-9-12-14-1-12-1-8 10-10 9 2 13-1 13 12 9 9 10 15-2 13 1 11-12 10-8 0-14 0-11-11-9z"/><circle cx="28" cy="27" r="8" fill="#f5d189"/>',
+    leaf: '<path fill="#8eae8c" d="M12 45Q6 13 49 10q5 39-28 37z"/><path d="m9 55 29-31m-20 20 1-13m6 6 13-1" fill="none"/>',
+    book: '<path fill="#dd977b" d="m13 12 36-5 5 45-37 6z"/><path fill="#fff4d4" d="m17 14 29-3 4 37-29 5z"/><path fill="#92b5a3" d="m18 9 30-4 5 40-30 6z"/><path d="m25 20 17-3m-16 9 13-2" fill="none"/>',
+    pencil: '<g transform="rotate(35 32 32)"><path fill="#e6a17b" d="M26 7h12v8H26z"/><path fill="#f1c36f" d="M26 15h12v32l-6 10-6-10z"/><path fill="#ffefd1" d="m26 47 6 10 6-10z"/><path d="M32 17v27"/></g>',
+    bottle: '<path fill="#93b8c3" d="M24 10h16v9q8 5 8 12v19q0 7-8 7H23q-7 0-7-7V31q0-7 8-12z"/><path fill="#7696a6" d="M23 7h18v10H23z"/><path fill="#e5f1e0" d="M17 34h30v15H17z"/><path d="m28 39 4 5 4-5" fill="none"/>',
+    apple: '<path fill="#dd9373" d="M32 24q-18-12-23 7-4 22 23 27 27-5 23-27-5-19-23-7z"/><path d="m32 25 2-15"/><path fill="#95aa7c" d="M34 17q-2-14 15-11-1 11-15 11z"/><path d="M18 32q-4 5-2 11" stroke="#fce3bb" fill="none"/>',
+    tissue: '<path fill="#dba9bb" d="m9 28 39-5 7 28-39 6z"/><path fill="#f8ebde" d="m9 28 11-11 37 6-9 9z"/><path fill="#fff9e9" d="m23 26-2-18 12 3 10-6 1 22z"/><path fill="#e8c9cd" d="m21 41 7-6 7 5 8-4"/>',
+    sandwich: '<path fill="#e8bc79" d="m9 49 23-36 25 34z"/><path fill="#ffedbb" d="m13 44 19-27 19 25z"/><path fill="#83a37a" d="m9 49 3-5 42-2 3 5z"/><path fill="#d98f79" d="m9 49 3 6 43-2 2-6z"/>',
+    cookie: '<path fill="#e0b276" d="M17 9q12-7 24 0 16 3 16 21 0 15-11 22-15 9-30-1Q2 45 7 27 4 13 17 9z"/><g fill="#967450" stroke="none"><circle cx="22" cy="21" r="3"/><circle cx="41" cy="18" r="3"/><circle cx="31" cy="35" r="4"/><circle cx="16" cy="40" r="3"/><circle cx="45" cy="42" r="3"/></g>',
+    berry: '<path fill="#d4898d" d="M12 21q-3 25 20 36 22-13 20-36z"/><path fill="#829d77" d="m13 23 8-12 11 4 11-5 9 13-11-3-9 6-9-6z"/><g stroke="#ffe0ae"><path d="m24 30 1 2m13-2 1 2m-8 8 1 2m-8 0 1 2m13-4 1 2m-7 7 1 2"/></g>',
+    bunny: '<path fill="#f5e3c2" d="M16 26Q4 0 15 4q9 4 10 21m9-1Q36-2 47 5q8 9-4 23"/><ellipse cx="31" cy="39" rx="23" ry="20" fill="#f7e7cf"/><path d="M20 36h1m20 0h1m-13 6 3 3 3-3m-3 3v4"/><path d="M13 44h7m24 0h7" stroke="#dda394"/>',
+    boat: '<path fill="#d5a072" d="m6 41 51-4-13 17H18z"/><path d="M30 8v31"/><path fill="#95b7bd" d="M27 9 10 34h17z"/><path fill="#e9bc6d" d="M34 17v17h19z"/><path d="M7 58q8-5 15-1t14 0 18-1" fill="none" stroke="#7f9ea2"/>',
+    window: '<path fill="#bf7766" d="M9 9h46v46H9z"/><path fill="#faf0d3" d="m32 14 8 12 10 6-12 8-6 10-8-12-10-6 12-8z"/><path fill="#bf7766" d="m32 23 8 9-8 9-8-9z"/>'
+  };
+  const icon = name => '<svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#645341" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">' + drawings[name] + '</g></svg>';
+  const labels = {flag:'小彩旗',flower:'小花',leaf:'叶子',book:'课本',pencil:'笔袋',bottle:'水杯',apple:'苹果',tissue:'纸巾',sandwich:'三明治',cookie:'饼干',berry:'草莓',bunny:'纸兔子',boat:'纸帆船'};
+  const shuffle = (array, rng) => array.map(value=>({value,sort:rng()})).sort((left,right)=>left.sort-right.sort).map(item=>item.value);
+  const controls = '<div class="actions"><button class="chip adv-undo">↶ 撤一步</button><button class="primary adv-check">准备好啦</button></div>';
+  function setup(host, intro, content) {
+    host.innerHTML='<section class="adv-game"><p class="puzzle-intro">'+intro+'</p>'+content+controls+'</section>';
+    return {undo:host.querySelector('.adv-undo'),check:host.querySelector('.adv-check')};
+  }
+  function flags(host,ctx) {
+    const pattern=shuffle(['flag','flower','leaf'],ctx.rng), sequence=Array.from({length:9},(_,index)=>pattern[index%3]), missing=[4,6,8];
+    let values=sequence.map((name,index)=>missing.includes(index)?null:name), cursor=missing[0], history=[];
+    const buttons=setup(host,'韩乐凡拉好了绳子。彩旗每三张重复一次，帮他补上三张漏掉的小装饰吧。','<div class="adv-bunting">'+values.map((name,index)=>'<button class="adv-flag" data-flag-slot="'+index+'" '+(missing.includes(index)?'':'disabled')+'></button>').join('')+'</div><p class="adv-note">先点空位，再选下面的图案。前面三张就是一组线索。</p><div class="choices adv-choices">'+pattern.map(name=>'<button class="chip" data-motif="'+name+'">'+icon(name)+labels[name]+'</button>').join('')+'</div>');
+    const paint=()=>{host.querySelectorAll('[data-flag-slot]').forEach((button,index)=>{button.innerHTML=values[index]?icon(values[index]):'<span>?</span>';button.setAttribute('aria-label','第'+(index+1)+'张，'+(values[index]?labels[values[index]]:'等你补上'));button.setAttribute('aria-pressed',String(cursor===index));});buttons.undo.disabled=!history.length;};
+    const change=(index,name)=>{history.push({values:values.slice(),cursor});values[index]=name;cursor=missing.find(position=>!values[position])??index;paint();};
+    host.querySelectorAll('[data-flag-slot]').forEach(button=>button.onclick=()=>{cursor=+button.dataset.flagSlot;paint();});
+    host.querySelectorAll('[data-motif]').forEach(button=>button.onclick=()=>change(cursor,button.dataset.motif));
+    buttons.undo.onclick=()=>{const prior=history.pop();if(prior){values=prior.values;cursor=prior.cursor;paint();}};
+    buttons.check.onclick=()=>{const wrong=missing.find(index=>values[index]!==sequence[index]);if(wrong!==undefined){cursor=wrong;paint();ctx.feedback('看看第'+(wrong+1)+'张，它和第'+(wrong%3+1)+'张在各自那组里的位置一样。再比一比图案。');}else ctx.win('三组彩旗接起来了！你找到了图案反复出现的小秘密。');};
+    ctx.setHint(()=>{const wrong=missing.find(index=>values[index]!==sequence[index]);return wrong===undefined?'图案都对上了，点「准备好啦」，让彩旗飞起来。':'第'+(wrong+1)+'张，应该和第'+(wrong%3+1)+'张一样。可以把三张当成一个小队来看。';});
+    ctx.setHelper(()=>{const wrong=missing.find(index=>values[index]!==sequence[index]);if(wrong!==undefined)change(wrong,sequence[wrong]);ctx.feedback('我们一起补上了一张。剩下的也按每组三张找一找吧。');});paint();
+  }
+  function backpack(host,ctx) {
+    const items=[{id:'book',width:2,height:2},{id:'pencil',width:3,height:1},{id:'bottle',width:1,height:2},{id:'apple',width:1,height:1},{id:'tissue',width:2,height:1}];
+    let placed={},selected='book',rotated=false,history=[];
+    const sizes=(item,rotation)=>rotation?[item.height,item.width]:[item.width,item.height];
+    const cellsFor=(item,position,rotation)=>{const [width,height]=sizes(item,rotation),column=position%4,row=Math.floor(position/4);if(column+width>4||row+height>3)return null;return Array.from({length:height},(_,vertical)=>Array.from({length:width},(_,horizontal)=>(row+vertical)*4+column+horizontal)).flat();};
+    const occupied=(layout)=>{const cells=Array(12).fill(null);for(const item of items){const entry=layout[item.id];if(entry)for(const cell of cellsFor(item,entry.position,entry.rotated))cells[cell]=item.id;}return cells;};
+    const solve=(layout)=>{const item=items.find(entry=>!layout[entry.id]);if(!item)return layout;const cells=occupied(layout);for(const rotation of [false,true])for(let position=0;position<12;position++){const needed=cellsFor(item,position,rotation);if(!needed||needed.some(cell=>cells[cell]))continue;const solution=solve({...layout,[item.id]:{position,rotated:rotation}});if(solution)return solution;}return null;};
+    const buttons=setup(host,'赵若妍要带材料去手工展。五样东西装满书包，不能重叠，也别伸出格子。','<div class="adv-pack-layout"><div class="adv-backpack"><div class="adv-pack-handle"></div><div class="adv-pack-grid">'+Array.from({length:12},(_,index)=>'<button data-pack-cell="'+index+'"></button>').join('')+'</div></div><div><div class="adv-inventory">'+shuffle(items,ctx.rng).map(item=>'<button class="chip" data-pack-item="'+item.id+'">'+icon(item.id)+'<span>'+labels[item.id]+'<small>'+item.width+' × '+item.height+' 格</small></span></button>').join('')+'</div><button class="chip" data-rotate>↻ 转个方向</button><p class="adv-note" id="pack-direction"></p></div></div><p class="adv-note">选物品 → 点它左上角要落下的格子。点已放好的物品，可以取出重摆。</p>');
+    const paint=()=>{const cells=occupied(placed);host.querySelectorAll('[data-pack-cell]').forEach((button,index)=>{const itemId=cells[index];button.className='adv-pack-cell '+(itemId?'pack-'+itemId:'');button.innerHTML=itemId&&placed[itemId].position===index?icon(itemId):'';button.setAttribute('aria-label',Math.floor(index/4)+1+'行'+(index%4+1)+'列，'+(itemId?labels[itemId]:'空位'));});host.querySelectorAll('[data-pack-item]').forEach(button=>{button.setAttribute('aria-pressed',String(button.dataset.packItem===selected));button.querySelector('small').textContent=placed[button.dataset.packItem]?'已放好 · 点选取出':items.find(item=>item.id===button.dataset.packItem).width+' × '+items.find(item=>item.id===button.dataset.packItem).height+' 格';});const item=items.find(entry=>entry.id===selected);host.querySelector('#pack-direction').textContent=item?labels[selected]+'：横着占 '+sizes(item,rotated)[0]+' 格，竖着占 '+sizes(item,rotated)[1]+' 格。':'都装好了，检查一下吧。';buttons.undo.disabled=!history.length;};
+    const remember=()=>history.push({placed:structuredClone(placed),selected,rotated});
+    host.querySelectorAll('[data-pack-item]').forEach(button=>button.onclick=()=>{remember();selected=button.dataset.packItem;rotated=false;delete placed[selected];paint();});
+    host.querySelector('[data-rotate]').onclick=()=>{if(selected){rotated=!rotated;paint();}};
+    host.querySelectorAll('[data-pack-cell]').forEach(button=>button.onclick=()=>{const position=+button.dataset.packCell,cells=occupied(placed);if(cells[position]){remember();selected=cells[position];rotated=placed[selected].rotated;delete placed[selected];paint();return;}if(!selected)return;const item=items.find(entry=>entry.id===selected),needed=cellsFor(item,position,rotated);if(!needed)return ctx.feedback('这件东西伸出书包了。往里面挪一格，或者转个方向试试。');if(needed.some(cell=>cells[cell]))return ctx.feedback('有一部分压住别的东西啦。找一块连在一起的空位试试。');remember();placed[selected]={position,rotated};selected=items.find(entry=>!placed[entry.id])?.id??null;rotated=false;paint();});
+    buttons.undo.onclick=()=>{const prior=history.pop();if(prior){({placed,selected,rotated}=prior);paint();}};
+    buttons.check.onclick=()=>Object.keys(placed).length===items.length?ctx.win('拉上拉链，正好装满！你把大小不同的东西安排得整整齐齐。'):ctx.feedback('还有 '+(items.length-Object.keys(placed).length)+' 样东西没放好。先找一块大空位，留给大物品。');
+    ctx.setHint(()=>{const solution=solve(placed);if(!solution)return'这几样东西挤住了后面的空位。可以先撤一步，给大的物品留一整块地方。';const item=items.find(entry=>!placed[entry.id]);if(!item)return'书包装好啦，点「准备好啦」出发。';const entry=solution[item.id];return'试试把'+labels[item.id]+'的左上角放在第'+(Math.floor(entry.position/4)+1)+'行、第'+(entry.position%4+1)+'列'+(entry.rotated?'，先转个方向':'')+'。';});
+    ctx.setHelper(()=>{const solution=solve(placed);if(!solution){const last=Object.keys(placed).at(-1);remember();delete placed[last];selected=last;rotated=false;paint();ctx.feedback('我们先取出'+labels[last]+'，给它换个更合适的位置。');return;}const item=items.find(entry=>!placed[entry.id]);if(item){remember();placed[item.id]=solution[item.id];selected=items.find(entry=>!placed[entry.id])?.id??null;rotated=false;paint();}ctx.feedback('我们一起摆好了一样。你来安排下一样吧。');});paint();
+  }
+  function picnic(host,ctx) {
+    const foods=['sandwich','cookie','berry'],names=['满满','韩乐凡','赵若妍'],supply=[3,3,6];
+    let baskets=names.map(()=>[0,0,0]),selected=0,history=[];
+    const remaining=food=>supply[food]-baskets.reduce((sum,basket)=>sum+basket[food],0);
+    const buttons=setup(host,'材料送到啦，先和朋友分享点心。每人分到四份，每人一份三明治，还要吃到草莓。','<div class="clues"><span class="clue">每人 4 份</span><span class="clue">每人 1 份三明治</span><span class="clue">每人至少 1 颗草莓</span></div><div class="choices adv-choices adv-foods">'+foods.map((food,index)=>'<button class="chip" data-food="'+index+'">'+icon(food)+'<span>'+labels[food]+'<small></small></span></button>').join('')+'</div><div class="adv-baskets">'+names.map((name,index)=>'<div class="adv-basket"><button class="adv-person" data-person="'+index+'"><span class="adv-face face-'+index+'">'+['满','乐','妍'][index]+'</span><strong>'+name+'</strong><small></small><span>＋ 放一份</span></button><div class="adv-servings">'+foods.map((food,foodIndex)=>'<button data-take="'+index+','+foodIndex+'">'+icon(food)+'<span></span></button>').join('')+'</div></div>').join('')+'</div><p class="adv-note">先选点心，再点朋友的篮子。点篮子里的小点心，就能拿回来。</p>');
+    const paint=()=>{host.querySelectorAll('[data-food]').forEach((button,index)=>{button.querySelector('small').textContent='还剩 '+remaining(index)+' 份';button.setAttribute('aria-pressed',String(selected===index));button.disabled=remaining(index)===0;});host.querySelectorAll('[data-person]').forEach((button,index)=>{button.querySelector('small').textContent='篮子里 '+baskets[index].reduce((sum,value)=>sum+value,0)+' / 4 份';});host.querySelectorAll('[data-take]').forEach(button=>{const [person,food]=button.dataset.take.split(',').map(Number);button.querySelector('span').textContent='× '+baskets[person][food]+' －';button.disabled=!baskets[person][food];button.setAttribute('aria-label','从'+names[person]+'的篮子取回一份'+labels[foods[food]]+'，现在有'+baskets[person][food]+'份');});buttons.undo.disabled=!history.length;};
+    const alter=(person,food,delta)=>{history.push(baskets.map(basket=>basket.slice()));baskets[person][food]+=delta;paint();};
+    host.querySelectorAll('[data-food]').forEach(button=>button.onclick=()=>{selected=+button.dataset.food;paint();});
+    host.querySelectorAll('[data-person]').forEach(button=>button.onclick=()=>{if(!remaining(selected))return ctx.feedback('这一种分完了。可以先选别的点心，也可以从篮子里拿回来。');alter(+button.dataset.person,selected,1);if(!remaining(selected))selected=supply.findIndex((_,index)=>remaining(index));paint();});
+    host.querySelectorAll('[data-take]').forEach(button=>button.onclick=()=>{const [person,food]=button.dataset.take.split(',').map(Number);alter(person,food,-1);selected=food;paint();});
+    const issue=()=>{for(let person=0;person<3;person++){const basket=baskets[person],total=basket.reduce((sum,value)=>sum+value,0);if(total!==4)return names[person]+'现在有'+total+'份，目标是4份。先'+(total<4?'补上':'拿回')+Math.abs(4-total)+'份。';if(basket[0]!==1)return names[person]+'要有且只有一份三明治，看看是不是需要和朋友调换。';if(!basket[2])return'记得给'+names[person]+'至少一颗草莓。';}return null;};
+    buttons.undo.onclick=()=>{if(history.length){baskets=history.pop();if(selected<0)selected=0;paint();}};
+    buttons.check.onclick=()=>{const problem=issue();if(problem)ctx.feedback(problem);else ctx.win('三只小篮子都刚刚好！每人四份，也照顾到了朋友喜欢的点心。');};
+    ctx.setHint(()=>issue()||'大家都分好啦，点「准备好啦」开动。');
+    ctx.setHelper(()=>{for(let person=0;person<3;person++)for(let food=0;food<3;food++)if(baskets[person][food]>[1,1,2][food]){alter(person,food,-1);selected=food;ctx.feedback('先拿回多的一份，留给还不够的朋友。');return;}for(let person=0;person<3;person++)for(let food=0;food<3;food++)if(baskets[person][food]<[1,1,2][food]&&remaining(food)>0){alter(person,food,1);selected=supply.findIndex((_,index)=>remaining(index));paint();ctx.feedback('我们给'+names[person]+'补了一份，你来接着分吧。');return;}ctx.feedback('点心分好啦！点「准备好啦」。');});paint();
+  }
+  function papercut(host,ctx) {
+    const left=Array.from({length:10},()=>ctx.rng()>.45);if(!left.some(Boolean))left[0]=true;if(left.every(Boolean))left[0]=false;
+    let right=Array(10).fill(false),history=[];
+    const buttons=setup(host,'满满要做一张对折的小窗花。纸展开以后，金线两边应该像照镜子一样。','<div class="adv-fold-label"><span>已经剪好的左半边</span><span>你来补齐右半边</span></div><div class="adv-paper">'+Array.from({length:25},(_,index)=>{const column=index%5,row=Math.floor(index/5);return column===2?'<span class="adv-fold" aria-hidden="true"></span>':column<2?'<span class="adv-cut-cell fixed '+(left[row*2+column]?'cutout':'')+'" data-left="'+(row*2+column)+'" aria-label="第'+(row+1)+'行左起第'+(column+1)+'格，'+(left[row*2+column]?'已剪开':'留纸')+'"></span>':'<button class="adv-cut-cell" data-cut="'+(row*2+4-column)+'"></button>';}).join('')+'</div><p class="adv-note">点一下剪开，再点一次留纸。找镜子里的同一个位置，不是照抄左边的顺序。</p>');
+    const paint=()=>{host.querySelectorAll('[data-cut]').forEach(button=>{const index=+button.dataset.cut;button.classList.toggle('cutout',right[index]);button.setAttribute('aria-pressed',String(right[index]));button.setAttribute('aria-label','第'+(Math.floor(index/2)+1)+'行右边'+(index%2===0?'最外侧':'靠金线')+'，'+(right[index]?'已剪开，再点留纸':'留纸，点一下剪开'));});buttons.undo.disabled=!history.length;};
+    const cut=index=>{history.push(right.slice());right[index]=!right[index];paint();};
+    host.querySelectorAll('[data-cut]').forEach(button=>button.onclick=()=>cut(+button.dataset.cut));
+    buttons.undo.onclick=()=>{if(history.length){right=history.pop();paint();}};
+    const wrong=()=>left.findIndex((value,index)=>value!==right[index]);
+    buttons.check.onclick=()=>{const index=wrong();if(index<0)ctx.win('窗花展开了，两边一样美！你学会了沿折痕找对称的位置。');else ctx.feedback('第'+(Math.floor(index/2)+1)+'行还有一对小格子没照好镜子。'+(index%2===0?'最外边对最外边':'靠金线对靠金线')+'，再看一眼。');};
+    ctx.setHint(()=>{const index=wrong();return index<0?'两边对称啦，点「准备好啦」展开窗花。':'第'+(Math.floor(index/2)+1)+'行，右边'+(index%2===0?'最外侧':'靠金线')+'的格子应该'+(left[index]?'剪开':'留着纸')+'。试着用手指同时指住它们。';});
+    ctx.setHelper(()=>{const index=wrong();if(index>=0)cut(index);ctx.feedback('我们一起找好了一对。继续看看其他几行吧。');});paint();
+  }
+  function showcase(host,ctx) {
+    const crafts=shuffle(['bunny','boat','flower'],ctx.rng),answer=Array.from({length:9},(_,index)=>(Math.floor(index/3)+index%3)%3),fixed=[0,4,8];
+    let values=answer.map((value,index)=>fixed.includes(index)?value:null),cursor=1,history=[];
+    const valid=(cells,index,value)=>cells.every((other,position)=>position===index||other!==value||Math.floor(position/3)!==Math.floor(index/3)&&position%3!==index%3);
+    const solve=cells=>{const index=cells.indexOf(null);if(index<0)return cells;for(let value=0;value<3;value++)if(valid(cells,index,value)){const next=cells.slice();next[index]=value;const result=solve(next);if(result)return result;}return null;};
+    const solution=()=>values.some((value,index)=>value!==null&&!valid(values,index,value))?null:solve(values);
+    const buttons=setup(host,'手工展开幕啦！满满和朋友把作品摆上九格小展台。每一横排、每一竖列，都要有兔子、帆船和小花各一个。','<div class="clues"><span class="clue">横着看：三种各一个</span><span class="clue">竖着看：三种各一个</span><span class="clue">有图钉的作品不用挪</span></div><div class="adv-showcase">'+values.map((value,index)=>'<button data-display="'+index+'" '+(fixed.includes(index)?'disabled':'')+'></button>').join('')+'</div><div class="choices adv-choices">'+crafts.map((name,index)=>'<button class="chip" data-craft="'+index+'">'+icon(name)+labels[name]+'</button>').join('')+'</div><p class="adv-note">点空格，再选作品。摆错了可以点那一格，直接换一种。</p>');
+    const paint=()=>{host.querySelectorAll('[data-display]').forEach((button,index)=>{button.innerHTML=(values[index]===null?'<span>＋</span>':icon(crafts[values[index]]))+(fixed.includes(index)?'<b class="adv-pin">●</b>':'');button.setAttribute('aria-pressed',String(cursor===index));button.setAttribute('aria-label','第'+(Math.floor(index/3)+1)+'排、第'+(index%3+1)+'列，'+(values[index]===null?'空位':labels[crafts[values[index]]])+(fixed.includes(index)?'，已固定':''));});buttons.undo.disabled=!history.length;};
+    const place=(index,value)=>{history.push({values:values.slice(),cursor});values[index]=value;cursor=values.findIndex((entry,position)=>entry===null&&!fixed.includes(position));if(cursor<0)cursor=index;paint();};
+    host.querySelectorAll('[data-display]').forEach(button=>button.onclick=()=>{cursor=+button.dataset.display;paint();});host.querySelectorAll('[data-craft]').forEach(button=>button.onclick=()=>place(cursor,+button.dataset.craft));
+    buttons.undo.onclick=()=>{const prior=history.pop();if(prior){values=prior.values;cursor=prior.cursor;paint();}};
+    buttons.check.onclick=()=>{for(let row=0;row<3;row++){const line=values.slice(row*3,row*3+3).filter(value=>value!==null);if(new Set(line).size!==line.length)return ctx.feedback('第'+(row+1)+'横排有重复的作品。看看这一排少了哪一种。');}for(let column=0;column<3;column++){const line=values.filter((value,index)=>index%3===column&&value!==null);if(new Set(line).size!==line.length)return ctx.feedback('第'+(column+1)+'竖列有重复的作品。换一种，让上下也各不相同。');}if(values.includes(null))return ctx.feedback('已经摆好的没有重复！还差'+values.filter(value=>value===null).length+'个空位，慢慢补齐吧。');ctx.win('九格展台布置好了！每排、每列都不重复，朋友的作品都亮相啦。');};
+    ctx.setHint(()=>{const solved=solution();if(!solved)return'现在有作品挤在同一排或同一列。先撤一步，再看看空格的横排和竖列分别缺什么。';const index=values.indexOf(null);return index<0?'展台布置好了，点「准备好啦」邀请朋友来参观。':'第'+(Math.floor(index/3)+1)+'排、第'+(index%3+1)+'列可以放'+labels[crafts[solved[index]]]+'。同时检查它的横排和竖列。';});
+    ctx.setHelper(()=>{const solved=solution();if(!solved){const wrong=values.findIndex((value,index)=>!fixed.includes(index)&&value!==null&&!valid(values,index,value));if(wrong>=0)place(wrong,null);else if(history.length){const prior=history.pop();values=prior.values;cursor=prior.cursor;paint();}ctx.feedback('先腾出一个冲突的位置，我们重新看这一排和这一列。');return;}const index=values.indexOf(null);if(index>=0)place(index,solved[index]);ctx.feedback('我们一起摆好了一件。你再看看下一格缺哪一种。');});paint();
+  }
+  window.Adventure={icon,levels:[
+    {title:'彩旗找规律',subtitle:'先找一个重复的小队',stamp:'彩旗观察员',art:'flag',run:flags},
+    {title:'书包大整理',subtitle:'给大东西留一整块空位',stamp:'收纳小达人',art:'book',run:backpack},
+    {title:'点心分一分',subtitle:'让三只篮子都刚刚好',stamp:'分享小管家',art:'berry',run:picnic},
+    {title:'窗花照镜子',subtitle:'沿着折痕找对称',stamp:'窗花设计师',art:'window',run:papercut},
+    {title:'小展台排一排',subtitle:'横竖都要各不相同',stamp:'手作策展人',art:'bunny',run:showcase}
+  ]};
+})();
+
+(() => {
+  const $=s=>document.querySelector(s), ids=['schedule','shop','route'], titles=['贴好课程表','逛文具小铺','送作业本'], desc=['按线索给课程贴排队','给手工角凑一袋零钱','绕过花坛，找到办公室'];
+  const days=['手工展筹备日','作品布置日','手工展开幕日'], numbers=['一','二','三','四','五'];
+  const plots=['先排三节课、买一件文具，再帮老师跑一趟。三个任务可以任选。','门口挂起了彩旗。今天多排一节课，还要数硬币、帮韩乐凡收作业！','纸窗花贴上了！五节课、优惠券和两位同学的本子，交给小班长来安排。'];
+  const skills=['顺序推理','零钱组合','空间规划'];
+  const stamps=[['课程小贴手','零钱小管家','校园小信使'],['排课能手','凑钱能手','送本能手'],['课表设计师','文具采购员','校园领航员']];
+  const reality=['真正的课表也有顺序。明天放学时，问问同学：哪节课在美术前面？','拿几枚真硬币，把一张彩纸当作价签。和家人轮流当店主，试试换一种付法。','用纸画出教室和办公室，在中间添一个花坛。给同学画一条绕开花坛的路。'];
+  const key='manman-class-diary-v1',fresh=()=>({salt:Math.floor(Math.random()*0xffffffff)>>>0,day:1,counts:Array(9).fill(0),extra:Array(5).fill(0),sound:false});
+  let st=fresh(),canSave=true,active=null,clean=null,hintFn=null,helperFn=null,hintUses=0,won=false,ac=null,modalType='';
+  try {const t=JSON.parse(localStorage.getItem(key));if(t&&Number.isInteger(t.salt)&&Array.isArray(t.counts)&&t.counts.length===9)st={salt:t.salt>>>0,day:Math.min(3,Math.max(1,Number(t.day)||1)),counts:t.counts.map(n=>Number.isSafeInteger(n)&&n>=0?n:0),extra:Array.isArray(t.extra)&&t.extra.length===5?t.extra.map(n=>Number.isSafeInteger(n)&&n>=0?n:0):Array(5).fill(0),sound:t.sound===true};}catch{}
+  function store(){try{localStorage.setItem(key,JSON.stringify(st))}catch{canSave=false}}
+  const count=()=>st.counts.filter(Boolean).length,mark=(d,i)=>st.counts[(d-1)*3+i],full=d=>ids.every((_,i)=>mark(d,i)),unlock=()=>full(1)?full(2)?3:2:1;
+  const extraCount=()=>st.extra.filter(Boolean).length,extraNext=()=>st.extra.findIndex(value=>!value),totalText=()=>count()+extraCount()+'/14';
+  const first=d=>ids.findIndex((_,i)=>!mark(d,i)),preferred=d=>{let next=first(d);return next<0?st.counts.slice((d-1)*3,d*3).indexOf(Math.min(...st.counts.slice((d-1)*3,d*3))):next};
+  const seed=(d,i)=>{let v=(st.salt ^ Math.imul((d-1)*3+i+1,2654435761) ^ Math.imul(mark(d,i)+1,2246822507))>>>0;return v};
+  function random(a){return ()=>{a=(a+0x6d2b79f5)>>>0;let n=Math.imul(a^a>>>15,1|a);n=n+Math.imul(n^n>>>7,61|n)^n;return ((n^n>>>14)>>>0)/4294967296}}
+  function soundUi(){$('#sound').setAttribute('aria-pressed',String(st.sound));$('#sound').textContent='♫ 音效'+(st.sound?'开':'关')}
+  function notes(list){if(!st.sound)return;try{ac||=new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume().catch(()=>{});list.forEach((hz,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+.10*i;o.type='sine';o.frequency.value=hz;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.08,t+.018);g.gain.exponentialRampToValueAtTime(.0001,t+.23);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.25)})}catch{}}
+  function home(d=st.day,focus=null){
+    if(clean){clean();clean=null}active=null;hintFn=null;helperFn=null;won=false;$('#puzzle').replaceChildren();$('#help-step').hidden=true;$('#gentle-note').hidden=true;
+    st.day=Math.max(1,Math.min(d,unlock()));store();d=st.day;$('#work').hidden=true;$('#home').hidden=false;
+    $('#total').textContent=totalText();$('#day-title').textContent='第'+numbers[d-1]+'天 · '+days[d-1];$('#day-story').textContent=plots[d-1];
+    $('.days').innerHTML=numbers.slice(0,3).map((n,j)=>'<button data-day="'+(j+1)+'" aria-label="第'+n+'天，'+days[j]+(j+1>unlock()?'，未解锁':'')+'" aria-pressed="'+(j+1===d)+'" aria-disabled="'+(j+1>unlock())+'">第'+n+'天</button>').join('');
+    $('#start').innerHTML=(full(d)?'换题再值日':first(d)===0&&!st.counts.slice((d-1)*3,d*3).some(Boolean)?'开始值日':'继续值日')+' <span aria-hidden="true">→</span>';
+    $('#list').innerHTML=ids.map((id,i)=>'<button class="card" data-task="'+id+'" aria-label="'+titles[i]+(mark(d,i)?'，已盖章，可换题':'，去完成')+'"><span class="card-art"><span class="num">0'+(i+1)+'</span>'+ClassArt.art(id)+(mark(d,i)?'<span class="checked">✓ 已盖章</span>':'')+'</span><span class="card-txt"><strong>'+titles[i]+'</strong><small>'+desc[i]+'</small><span class="card-arrow" aria-hidden="true">→</span></span></button>').join('');
+    $('#foot-note').textContent='本页 '+ids.filter((_,i)=>mark(d,i)).length+' / 3 枚印章';document.title='满满的值日手账 · 校园益智游戏';
+    $('#adventure-progress').textContent=extraCount()+' / 5 枚新印章';
+    $('#adventure-start').textContent=extraNext()<0?'再逛一次手作展 →':extraCount()?'继续新故事 →':'开始新故事 →';
+    $('#adventure-path').innerHTML=Adventure.levels.map((level,index)=>'<button class="adventure-stop '+(st.extra[index]?'completed':'')+'" data-extra="'+index+'" aria-disabled="'+(extraNext()>=0&&index>extraNext())+'"><span class="adventure-number">'+(st.extra[index]?'✓':index+1)+'</span>'+Adventure.icon(level.art)+'<strong>'+level.title+'</strong><small>'+(st.extra[index]?'已收集印章':extraNext()>=0&&index>extraNext()?'完成前一关后开启':level.subtitle)+'</small></button>').join('');
+    window.scrollTo(0,0);if(focus)$(focus)?.focus({preventScroll:true});
+  }
+  function play(d,i){
+    if(clean){clean();clean=null}if(d>unlock())return;st.day=d;store();active={d,i};hintFn=null;helperFn=null;hintUses=0;won=false;$('#help-step').hidden=true;$('#gentle-note').hidden=true;
+    $('#home').hidden=true;$('#work').hidden=false;$('#work-page').textContent='第'+numbers[d-1]+'天 · '+days[d-1];$('#work-label').textContent='任务 0'+(i+1)+'  /  '+skills[i];$('#work-title').textContent=titles[i];
+    $('#work-icon').innerHTML=ClassArt.art(ids[i]);$('#feedback').textContent='';let a=active,v=seed(d,i);
+    clean=window.Puzzles[ids[i]]($('#puzzle'),{level:d,seed:v,rng:random(v),feedback:s=>{if(active===a)$('#feedback').textContent=s},setHint:f=>{hintFn=f},win:s=>{if(active===a&&!won)reward(d,i,s)}});
+    document.title=titles[i]+' · 满满的值日手账';window.scrollTo(0,0);$('#work-title').focus({preventScroll:true});notes([330]);
+  }
+  const dialog=$('#dialog');function show(kind,content){modalType=kind;dialog.className=kind;$('#dialog-body').innerHTML=content;dialog.showModal()}
+  function dismiss(){modalType='';dialog.close()}
+  function playExtra(index){
+    if(index<0||index>4||extraNext()>=0&&index>extraNext())return;
+    if(clean){clean();clean=null}active={extra:index};hintFn=null;helperFn=null;hintUses=0;won=false;$('#help-step').hidden=true;$('#gentle-note').hidden=false;
+    const level=Adventure.levels[index],current=active;
+    $('#home').hidden=true;$('#work').hidden=false;$('#feedback').textContent='';
+    $('#work-page').textContent='课后创意工坊 · '+(index+1)+' / 5';$('#work-label').textContent='第'+numbers[index]+'关 · '+level.subtitle;$('#work-title').textContent=level.title;$('#work-icon').innerHTML=Adventure.icon(level.art);
+    clean=level.run($('#puzzle'),{rng:random((st.salt^Math.imul(index+27,2654435761)^Math.imul(st.extra[index]+1,2246822507))>>>0),feedback:text=>{if(active===current)$('#feedback').textContent=text},setHint:handler=>hintFn=handler,setHelper:handler=>helperFn=handler,win:text=>{if(active===current&&!won)rewardExtra(index,text)}});
+    document.title=level.title+' · 满满的创意工坊';window.scrollTo(0,0);$('#work-title').focus({preventScroll:true});notes([330]);
+  }
+  function rewardExtra(index,text){
+    won=true;const already=!!st.extra[index];st.extra[index]++;store();$('#total').textContent=totalText();notes([440,554.4,659.3]);
+    const complete=extraNext()<0,level=Adventure.levels[index];
+    show('reward','<div class="medal">'+Adventure.icon(level.art)+'</div><div class="eyebrow">'+level.stamp+'</div><h2>'+(complete&&!already?'小小手作展，开幕啦！':already?'又解开一种新排法！':'第'+numbers[index]+'枚新印章，到手！')+'</h2><p id="extra-reason"></p>'+(complete?'<div class="adv-finale">'+Adventure.levels.map(item=>Adventure.icon(item.art)).join('')+'</div>':'')+'<p class="life-tip">'+(complete?'彩旗、书包、点心、窗花和展台都准备好了。满满、韩乐凡和赵若妍的小展览开幕！':index===1?'小书包收好了。接下来换种玩法，给朋友分点心。':'收好了 '+extraCount()+' / 5 枚新印章。可以继续，也可以先休息，进度会记住。')+'</p><div class="actions"><button class="primary" id="extra-next">'+(complete?'看看五枚印章':'去下一关 →')+'</button><button class="chip" id="extra-rest">先休息一下</button></div>');
+    $('#extra-reason').textContent=text;
+    $('#extra-next').onclick=()=>{dismiss();if(complete){home();album()}else playExtra(extraNext())};
+    $('#extra-rest').onclick=()=>{dismiss();home(st.day,'[data-extra="'+index+'"]')};
+  }
+  function reward(d,i,t){
+    won=true;const already=!!mark(d,i);st.counts[(d-1)*3+i]++;store();$('#total').textContent=totalText();notes([440,554.4,659.3]);
+    const next=first(d),all=count()===9,last=next<0;
+    let headline=already?'这道新题也解开啦！':all?'九枚印章，集齐啦！':last?'这一页，盖满啦！':'盖上「'+stamps[d-1][i]+'」！';
+    let line=already?'这枚章已经在手账里，换个题还能练。':all?'满满的三天值日完成了，手工展开幕啦！':last?'明天的值日单已经打开了。':'本页已收集 '+ids.filter((_,j)=>mark(d,j)).length+' / 3 枚印章。';
+    show('reward','<div class="medal">'+ClassArt.art(ids[i])+'</div><div class="eyebrow">'+stamps[d-1][i]+' · 第'+numbers[d-1]+'天</div><h2>'+headline+'</h2><p id="reason"></p><p class="life-tip"></p><div class="actions"><button class="primary" id="go-next">'+(!already&&all?'翻开印章册':last&&d<3?'翻到下一天':last?'换题再玩':'去下一个任务')+' →</button><button class="chip" id="reward-home">回手账</button></div>');
+    $('#reason').textContent=t;$('.life-tip').textContent=line;
+    $('#go-next').onclick=()=>{dismiss();if(all&&!already){home(d);album()}else if(last&&d<3){home(d+1,'#start')}else play(d,next<0?preferred(d):next)};
+    $('#reward-home').onclick=()=>{dismiss();home(d,'[data-task="'+ids[i]+'"]')};
+  }
+  function album(){
+    const picked=active?.i??preferred(st.day);
+    show('album','<div class="eyebrow">满满的校园收藏</div><h2>我的印章册 · '+totalText()+'</h2><div class="album-row"><strong>新故事 · 课后创意工坊</strong><div class="stamps extra-stamps">'+Adventure.levels.map((level,index)=>'<span class="'+(st.extra[index]?'got':'')+'" aria-label="'+level.stamp+(st.extra[index]?'，已盖章':'，待收集')+'">'+Adventure.icon(level.art)+level.stamp+'</span>').join('')+'</div></div>'+days.map((name,j)=>'<div class="album-row"><strong>第'+numbers[j]+'天 · '+name+'</strong><div class="stamps">'+ids.map((id,i)=>'<span class="'+(mark(j+1,i)?'got':'')+'" aria-label="'+stamps[j][i]+(mark(j+1,i)?'，已盖章':'，待收集')+'">'+ClassArt.art(id)+stamps[j][i]+'</span>').join('')+'</div></div>').join('')+'<p class="life-tip"><b>回到生活里：</b>'+reality[picked]+'</p><button class="primary" id="close-album">合上印章册</button>');
+    $('#close-album').onclick=dismiss;
+  }
+  dialog.addEventListener('cancel',e=>{if(modalType==='reward'){e.preventDefault();const previous=active;dismiss();if(previous.extra!==undefined)home(st.day,'[data-extra="'+previous.extra+'"]');else home(previous.d,'[data-task="'+ids[previous.i]+'"]')}else modalType=''});
+  dialog.addEventListener('click',e=>{if(e.target===dialog&&modalType!=='reward'){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss()}});
+  $('#book').innerHTML=ClassArt.book;$('#campus').innerHTML=ClassArt.scene;
+  $('#start').onclick=()=>play(st.day,preferred(st.day));$('#list').onclick=e=>{let b=e.target.closest('[data-task]');if(b)play(st.day,ids.indexOf(b.dataset.task))};
+  $('.days').onclick=e=>{let b=e.target.closest('[data-day]');if(!b)return;let d=+b.dataset.day;if(d>unlock()){show('locked','<div class="eyebrow">下一页的约定</div><h2>先把前一页盖满吧</h2><p>完成第'+numbers[unlock()-1]+'天的三件小事，就能翻到下一天。还差 '+ids.filter((_,i)=>!mark(unlock(),i)).length+' 枚章。</p><button class="primary" id="lock-ok">回去值日</button>');$('#lock-ok').onclick=()=>{dismiss();home(unlock(),'#start')}}else home(d,'.days [data-day="'+d+'"]')};
+  $('#hint').onclick=()=>{if(hintFn){$('#feedback').textContent=hintFn();hintUses++;if(helperFn&&hintUses>=2)$('#help-step').hidden=false}};$('#back').onclick=()=>{if(active){if(active.extra!==undefined)home(st.day,'[data-extra="'+active.extra+'"]');else home(active.d,'[data-task="'+ids[active.i]+'"]')}};
+  $('#help-step').onclick=()=>{if(helperFn&&!won)helperFn()};
+  $('#adventure-start').onclick=()=>playExtra(extraNext()<0?0:extraNext());
+  $('#adventure-path').onclick=event=>{const button=event.target.closest('[data-extra]');if(!button)return;if(button.getAttribute('aria-disabled')==='true'){const next=extraNext();show('locked','<div class="eyebrow">我们一关一关来</div><h2>先帮朋友做好眼前这件事</h2><p>完成「'+Adventure.levels[next].title+'」，下一关就会打开。卡住时可以点两次提示，我们一起做一步。</p><button class="primary" id="extra-unlock">去第'+numbers[next]+'关 →</button>');$('#extra-unlock').onclick=()=>{dismiss();playExtra(next)}}else playExtra(+button.dataset.extra)};
+  $('#puzzle').addEventListener('click',e=>{if(e.target.closest('button'))$('#feedback').textContent=''},true);
+  $('#album').onclick=album;$('#sound').onclick=()=>{st.sound=!st.sound;store();soundUi();if(st.sound)notes([440,554.4])};soundUi();home(st.day);
+})();
+</script></body></html>

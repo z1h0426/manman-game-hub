@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eee5dc"><title>满满的星光开卡屋 · 3D版</title><link rel="icon" href="assets/star.svg"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/art.js"></script><script defer src="assets/game.js"></script></head>
+<body>
+<header><a class="brand" href="index.html"><span class="brand-star">✧</span><span>满满的星光开卡屋<small>A LITTLE WORLD OF FRIENDSHIP</small></span><b>3D</b></a><nav aria-label="主导航"><button class="nav active" data-page="desk">开卡桌</button><button class="nav" data-page="album">收藏册 <span id="collection-count">0 / 12</span></button></nav><div class="header-tools"><button id="sound-toggle" aria-pressed="true" aria-label="开关音效">♫</button><button id="info-button" aria-label="游戏说明">?</button></div></header>
+<main>
+<section id="desk-page" class="desk-page">
+ <div class="room-grain"></div><div id="stage-space"><div id="scene-host"></div></div>
+ <aside class="left-panel"><p class="eyebrow">MANMAN’S STARLIGHT ATELIER</p><h1>拆开星光，<br>收藏友谊。</h1><p class="intro">一张卡，一位朋友。<br>每一位都只来一次。</p><div class="pack-box"><div class="box-heading"><strong>满满的卡包盒</strong><span id="pack-count">4 包未拆</span></div><div id="pack-list"></div><p class="box-note">4 包 × 3 张 · 12 位不同的朋友</p></div></aside>
+ <div class="view-toolbar" aria-label="3D视角"><span>转一转小世界</span><button class="active" data-view="desk">桌面</button><button data-view="top">俯看</button><button data-view="close">近看</button></div>
+ <div class="unique-badge"><span>✧</span><div><strong>每个角色 · 只有一张</strong><small>UNIQUE FRIENDS, UNIQUE MAGIC</small></div></div>
+ <div id="center-note"></div><div id="action-panel" class="action-panel" aria-live="polite"></div>
+ <div class="scene-hint" id="scene-hint">拖动空白处转动桌面 · 向左拖卡包撕开封口</div>
+ <div id="loading" class="loading"><span class="loading-star">✦</span><strong>正在点亮满满的小世界</strong><small>准备好 12 位不同的小马朋友…</small></div>
+</section>
+<section id="album-page" hidden></section>
+</main>
+<footer><span>为满满制作的小马宝莉主题同人游戏</span><span>12 位角色各一张 · 每包仅拆一次</span><button id="save-status">进度自动保存在当前浏览器</button></footer>
+<dialog id="card-dialog"><button class="dialog-close" id="close-card" aria-label="关闭卡片">×</button><div class="detail-grid"><div id="inspect-stage"></div><div class="detail-info" id="detail-info"></div></div></dialog>
+<dialog id="info-dialog"><button class="dialog-close" id="close-info" aria-label="关闭说明">×</button><p class="eyebrow">A NOTE FOR MANMAN</p><h2>给满满的一张小纸条</h2><p>四个卡包，每包三张，一共十二位不同的朋友。<strong>每个角色只有一张卡，每包只拆一次。</strong></p><p>向左拖动包装撕开封口，也可以点下面的按钮。翻开卡片后，在卡片上左右拖动，可以看见金色边缘与反光；旁边还会出现立体小马摆件。</p><p>中途关掉，同一个浏览器、同一个入口再打开，会接着当前进度。清除浏览器数据、使用无痕窗口或换设备不会自动带走收藏。</p><p class="small-note">这是独立的 3D 新版，拥有自己的收藏进度。免费，无充值和广告。角色为自行绘制的同人插画和模型，并非官方实体卡扫描。</p><button class="button primary" id="info-ok">知道啦，去看看</button></dialog>
+<div id="toast" role="status" aria-live="polite"></div><div id="announcer" class="sr-only" aria-live="polite"></div>
+</body></html>

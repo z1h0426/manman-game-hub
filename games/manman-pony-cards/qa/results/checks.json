@@ -1,0 +1,17 @@
+{
+  "passed": [
+    "Four numbered packs contain 24 unique cards",
+    "Drag tears the pack once; reload resumes the same committed contents",
+    "Revealed card survives reload without a second collection",
+    "Same-browser tabs share opening progress and sound preference",
+    "Card inspection, favorite/unfavorite, Escape refresh and standalone SVG download",
+    "Six-card summary survives reload; archiving returns to an unopened pack",
+    "Previously opened pack cannot be opened or rerolled",
+    "All four packs finish once, keep all 24 cards, and stay finished after reload",
+    "Complete album, six star-foil cards and 24-card collection export",
+    "No browser errors or external network requests",
+    "Desk, card, dialog and album fit 320–1920px layouts",
+    "Local index.html works offline and retains its browser save"
+  ],
+  "page_errors": []
+}
